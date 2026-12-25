@@ -1,4 +1,4 @@
-/* After skagedal.tech: the slate palette, system sans-serif, a 48rem column. */
+/* After skagedal.tech: the slate palette and system sans-serif. */
 
 :root {
   color-scheme: light dark;
@@ -62,89 +62,147 @@ a:hover {
   outline-offset: 2px;
 }
 
-.page {
-  max-width: 48rem;
-  margin: 0 auto;
-  padding: 0 1rem;
-}
+/* A full-width bar, then the description, the list and the filters side by side. */
 
-@media (min-width: 640px) {
-  .page {
-    padding: 0 1.5rem;
-  }
-}
-
-/* Header and footer, as on the blog. */
-
-.site-header {
+.topbar {
   border-bottom: 1px solid var(--border);
 }
 
-.site-header nav {
+.topbar nav {
   display: flex;
   justify-content: space-between;
   align-items: baseline;
+  gap: 1rem;
   padding: 1rem;
 }
 
-.site-header .home {
-  color: inherit;
+@media (min-width: 640px) {
+  .topbar nav {
+    padding: 1rem 1.5rem;
+  }
+}
+
+.brand {
+  margin: 0;
+}
+
+.brand .name {
+  color: var(--foreground);
   font-weight: 600;
   letter-spacing: -0.025em;
 }
 
-.site-header .home:hover {
+.brand .by {
+  color: var(--muted);
+  font-size: 0.875rem;
+}
+
+.brand a:hover {
   text-decoration: none;
   opacity: 0.8;
 }
 
-.site-header .lang-switch {
+.topbar .lang-switch {
   font-size: 0.875rem;
   color: var(--muted);
 }
 
-.site-header .lang-switch:hover {
+.topbar .lang-switch:hover {
   color: var(--foreground);
   text-decoration: none;
 }
 
-main {
-  padding: 1rem;
+.layout {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr);
+  grid-template-areas: "about" "filters" "main";
+  gap: 1.5rem;
+  max-width: 84rem;
+  margin: 0 auto;
+  padding: 1.5rem 1rem;
 }
 
-h1 {
-  margin: 2rem 0 1.25rem;
-  font-size: 2.25rem;
-  line-height: 1.1;
-  font-weight: 700;
-  letter-spacing: -0.025em;
+.about {
+  grid-area: about;
 }
+
+.filters {
+  grid-area: filters;
+}
+
+main {
+  grid-area: main;
+  min-width: 0;
+}
+
+@media (min-width: 768px) {
+  .layout {
+    grid-template-columns: minmax(0, 1fr) 15rem;
+    grid-template-areas: "about filters" "main filters";
+    gap: 2rem 2.5rem;
+    padding: 2rem 1.5rem;
+  }
+
+  .filters .sticky {
+    position: sticky;
+    top: 1.5rem;
+    max-height: calc(100vh - 3rem);
+    overflow-y: auto;
+    /* Room for the focus ring inside the scroller. */
+    padding: 2px;
+    margin: -2px;
+  }
+}
+
+@media (min-width: 1150px) {
+  .layout {
+    grid-template-columns: 15rem minmax(0, 1fr) 15rem;
+    grid-template-areas: "about main filters";
+    gap: 3rem;
+  }
+
+  .about .sticky {
+    position: sticky;
+    top: 2rem;
+  }
+}
+
+/* The description */
 
 .intro {
   margin: 0 0 0.75rem;
   color: var(--text);
-  font-size: 1.0625rem;
 }
 
-.note {
-  margin: 0 0 2rem;
+.note,
+.credits {
+  margin: 0 0 0.75rem;
   color: var(--subtle);
   font-size: 0.875rem;
 }
 
-/* Filters */
-
-.filters {
-  display: grid;
-  gap: 0.75rem;
-  margin: 0 0 2rem;
-  padding-bottom: 1.25rem;
-  border-bottom: 1px solid var(--border);
+@media (min-width: 768px) and (max-width: 1149px) {
+  .about {
+    max-width: 44rem;
+  }
 }
 
-.filters input,
-.filters select,
-.segmented button {
+@media (min-width: 1150px) {
+  .intro {
+    font-size: 0.9375rem;
+  }
+}
+
+/* Filters */
+
+.filters form {
+  display: grid;
+  gap: 0.75rem;
+  align-content: start;
+}
+
+.filters input[type="search"],
+.panel-toggle {
   font: inherit;
   font-size: 0.9375rem;
   color: var(--foreground);
@@ -155,45 +213,14 @@ h1 {
 
 .filters input[type="search"] {
   width: 100%;
-  padding: 0.55rem 0.75rem;
+  padding: 0.5rem 0.75rem;
 }
 
-.controls {
+.status-row {
   display: flex;
-  flex-wrap: wrap;
-  gap: 0.75rem;
+  justify-content: space-between;
   align-items: center;
-}
-
-.segmented {
-  display: inline-flex;
-}
-
-.segmented button {
-  padding: 0.4rem 0.85rem;
-  cursor: pointer;
-  border-radius: 0;
-  margin-left: -1px;
-}
-
-.segmented button:first-child {
-  border-radius: 0.5rem 0 0 0.5rem;
-  margin-left: 0;
-}
-
-.segmented button:last-child {
-  border-radius: 0 0.5rem 0.5rem 0;
-}
-
-.segmented button[aria-checked="true"] {
-  background: var(--surface);
-  font-weight: 600;
-  position: relative;
-}
-
-.select select {
-  padding: 0.4rem 0.6rem;
-  max-width: 100%;
+  gap: 0.75rem;
 }
 
 .status {
@@ -203,6 +230,97 @@ h1 {
   align-items: baseline;
   font-size: 0.875rem;
   color: var(--subtle);
+}
+
+.panel-toggle {
+  padding: 0.3rem 0.75rem;
+  font-size: 0.875rem;
+  cursor: pointer;
+}
+
+.panel-toggle[aria-expanded="true"] {
+  background: var(--surface);
+}
+
+.facets {
+  display: none;
+  gap: 1.5rem;
+  padding-top: 0.5rem;
+}
+
+.facets.open {
+  display: grid;
+}
+
+@media (min-width: 768px) {
+  .panel-toggle {
+    display: none;
+  }
+
+  .facets {
+    display: grid;
+  }
+}
+
+.facet {
+  margin: 0;
+  padding: 0;
+  border: 0;
+  min-width: 0;
+}
+
+.facet legend {
+  padding: 0;
+  margin-bottom: 0.4rem;
+  font-size: 0.75rem;
+  font-weight: 600;
+  letter-spacing: 0.05em;
+  text-transform: uppercase;
+  color: var(--subtle);
+}
+
+.option {
+  display: flex;
+  align-items: center;
+  gap: 0.5rem;
+  padding: 0.15rem 0;
+  font-size: 0.9375rem;
+  color: var(--text);
+  cursor: pointer;
+}
+
+.option input {
+  flex: none;
+  width: 1rem;
+  height: 1rem;
+  margin: 0;
+  accent-color: var(--link);
+}
+
+.option .name {
+  flex: 1;
+  min-width: 0;
+  overflow: hidden;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+}
+
+.option .count {
+  color: var(--muted);
+  font-size: 0.8125rem;
+  font-variant-numeric: tabular-nums;
+}
+
+.option:has(input:checked) .name {
+  color: var(--foreground);
+  font-weight: 600;
+}
+
+.more {
+  display: flex;
+  gap: 1rem;
+  margin: 0.35rem 0 0 1.5rem;
+  font-size: 0.875rem;
 }
 
 .link {
@@ -232,15 +350,34 @@ h1 {
   align-items: start;
 }
 
-/* The publication's own app icon; some are circles, some full-bleed squares. */
+/* The publication's own app icon over a monogram; some icons are circles, some full-bleed squares. */
 .logo {
+  display: grid;
   width: 2.5rem;
   height: 2.5rem;
   margin-top: 0.2rem;
   border-radius: 0.5rem;
-  object-fit: cover;
+  overflow: hidden;
   background: var(--surface);
-  box-shadow: 0 0 0 1px var(--border);
+  box-shadow: inset 0 0 0 1px var(--border);
+}
+
+.logo > * {
+  grid-area: 1 / 1;
+}
+
+.logo img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
+.monogram {
+  place-self: center;
+  font-size: 0.875rem;
+  font-weight: 700;
+  letter-spacing: -0.025em;
+  color: var(--subtle);
 }
 
 @media (max-width: 480px) {
@@ -253,11 +390,15 @@ h1 {
     width: 2rem;
     height: 2rem;
   }
+
+  .monogram {
+    font-size: 0.75rem;
+  }
 }
 
 .entry h3 {
   margin: 0;
-  font-size: 1.375rem;
+  font-size: 1.25rem;
   line-height: 1.3;
   font-weight: 600;
   letter-spacing: -0.025em;
@@ -298,15 +439,11 @@ h1 {
 }
 
 .site-footer {
-  margin: 3rem 0 1.5rem;
-  padding: 1.5rem 1rem 0;
+  margin: 3rem 0 0;
+  padding-top: 1.5rem;
   border-top: 1px solid var(--border);
-  display: grid;
-  justify-items: center;
-  gap: 0.5rem;
   color: var(--muted);
   font-size: 0.9375rem;
-  text-align: center;
 }
 
 .site-footer p {
