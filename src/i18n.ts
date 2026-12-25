@@ -3,13 +3,21 @@ import type { Lang } from "./data";
 export const paths: Record<Lang, string> = { en: "/", sv: "/sv/" };
 export const locales: Record<Lang, string> = { en: "en-GB", sv: "sv-SE" };
 
+/** Plain text, or a link to the contact page or the repository. */
+export type AboutPart = string | { href: "contact" | "repo"; text: string };
+
 const strings = {
   en: {
     title: "AI in Swedish media",
-    description: "What Swedish newspapers and magazines write about artificial intelligence and its risks: news, editorials, op-eds and columns, some with a short summary.",
-    intro: (n: number, pubs: number) =>
-      `What Swedish newspapers and magazines write about artificial intelligence and the risks it brings. ${n} pieces from ${pubs} publications, some with a short summary.`,
-    titlesNote: "Titles are as published, in Swedish. The summaries are written for this collection; follow the links to read the pieces.",
+    description: "What is written in Swedish newspapers and magazines about artificial intelligence and its risks: news, editorials, op-eds and columns, some with a short summary.",
+    intro: "What is written in Swedish newspapers and magazines about artificial intelligence and the risks it brings.",
+    about: [
+      "The selection is curated and summarised with the help of AI. Titles are as published, in Swedish. A summary is missing where I don't have access to the piece. Updates are made continually, but not automatically. ",
+      { href: "contact", text: "Contact me" },
+      " for additions, corrections and comments. Or contribute on ",
+      { href: "repo", text: "GitHub" },
+      ".",
+    ] as AboutPart[],
     search: "Search",
     searchPlaceholder: "Search titles, authors and summaries",
     all: "All",
@@ -17,6 +25,8 @@ const strings = {
     news: "News",
     filters: "Filters",
     type: "Type",
+    year: "Year",
+    compact: "Compact",
     publications: "Publications",
     authors: "Authors",
     showMore: "Show more",
@@ -27,8 +37,6 @@ const strings = {
     paywall: "Paywall",
     by: "By",
     language: "Language",
-    collectedBy: "Collected by",
-    source: "Data and source on GitHub",
     types: {
       news: "News",
       editorial: "Editorial",
@@ -42,10 +50,15 @@ const strings = {
   },
   sv: {
     title: "AI i svenska medier",
-    description: "Vad svenska tidningar och tidskrifter skriver om artificiell intelligens och dess risker: nyheter, ledare, debattartiklar och krönikor, en del med en kort sammanfattning.",
-    intro: (n: number, pubs: number) =>
-      `Vad svenska tidningar och tidskrifter skriver om artificiell intelligens och riskerna med den. ${n} texter från ${pubs} publikationer, en del med en kort sammanfattning.`,
-    titlesNote: "Rubrikerna är som de publicerades. Sammanfattningarna är skrivna för den här samlingen; följ länkarna för att läsa texterna.",
+    description: "Vad som skrivs i svenska tidningar och tidskrifter om artificiell intelligens och dess risker: nyheter, ledare, debattartiklar och krönikor, en del med en kort sammanfattning.",
+    intro: "Vad som skrivs i svenska tidningar och tidskrifter om artificiell intelligens och riskerna med den.",
+    about: [
+      "Urvalet är kurerat och sammanfattat med hjälp av AI. Rubrikerna är som de publicerades. Sammanfattning saknas där jag saknar tillgång till artikeln. Uppdateringar sker fortlöpande, men inte automatiskt. ",
+      { href: "contact", text: "Kontakta mig" },
+      " för tillägg, rättningar och kommentarer. Eller bidra via ",
+      { href: "repo", text: "GitHub" },
+      ".",
+    ] as AboutPart[],
     search: "Sök",
     searchPlaceholder: "Sök bland rubriker, skribenter och sammanfattningar",
     all: "Alla",
@@ -53,6 +66,8 @@ const strings = {
     news: "Nyheter",
     filters: "Filter",
     type: "Typ",
+    year: "År",
+    compact: "Kompakt",
     publications: "Publikationer",
     authors: "Skribenter",
     showMore: "Visa fler",
@@ -63,8 +78,6 @@ const strings = {
     paywall: "Betalvägg",
     by: "Av",
     language: "Språk",
-    collectedBy: "Samlat av",
-    source: "Data och källkod på GitHub",
     types: {
       news: "Nyhet",
       editorial: "Ledare",
@@ -88,4 +101,16 @@ export function formatDate(value: string, lang: Lang): string {
   const options: Intl.DateTimeFormatOptions =
     value.length === 7 ? { month: "long", year: "numeric" } : { day: "numeric", month: "long", year: "numeric" };
   return date.toLocaleDateString(locales[lang], { ...options, timeZone: "UTC" });
+}
+
+/** A day without its year, for under a month's heading; a month or a year as it is. */
+export function formatDay(value: string, lang: Lang): string {
+  if (value.length < 10) return formatDate(value, lang);
+  return new Date(`${value}T12:00:00Z`).toLocaleDateString(locales[lang], { day: "numeric", month: "short", timeZone: "UTC" });
+}
+
+/** The heading for a month ("2026-12") or a year ("2015"). */
+export function formatMonth(key: string, lang: Lang): string {
+  const text = formatDate(key, lang);
+  return text.charAt(0).toLocaleUpperCase(locales[lang]) + text.slice(1);
 }

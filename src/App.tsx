@@ -1,21 +1,34 @@
-import { useEffect, useMemo, useRef, useState } from "react";
+import { Fragment, useEffect, useMemo, useRef, useState } from "react";
 import { articles, opinionTypes, publicationById, type Article, type Lang } from "./data";
-import { formatDate, paths, t, type Strings } from "./i18n";
+import { formatDate, formatDay, formatMonth, paths, t, type Strings } from "./i18n";
 
 type Genre = "opinion" | "news";
 const genres: Genre[] = ["opinion", "news"];
 const genreOf = (a: Article): Genre => (opinionTypes.has(a.type) ? "opinion" : "news");
 
-type Filters = { q: string; genres: Genre[]; pubs: string[]; authors: string[] };
-const noFilters: Filters = { q: "", genres: [], pubs: [], authors: [] };
+const yearOf = (a: Article) => a.date.slice(0, 4);
+const monthOf = (a: Article) => a.date.slice(0, 7);
 
-const repo = "https://github.com/skagedal/ai-media";
+type Filters = { q: string; genres: Genre[]; years: string[]; pubs: string[]; authors: string[] };
+const noFilters: Filters = { q: "", genres: [], years: [], pubs: [], authors: [] };
+
+const links = { contact: "https://skagedal.tech/contact", repo: "https://github.com/skagedal/ai-media" };
+
+/** Remembers a per-viewer setting; private browsing may refuse storage. */
+function store(key: string, value: string) {
+  try {
+    localStorage.setItem(key, value);
+  } catch {
+    // The setting then lasts only for this page.
+  }
+}
 
 function readParams(): Filters {
   const p = new URLSearchParams(window.location.search);
   return {
     q: p.get("q") ?? "",
     genres: p.getAll("show").filter((g): g is Genre => (genres as string[]).includes(g)),
+    years: p.getAll("year"),
     pubs: p.getAll("pub"),
     authors: p.getAll("author"),
   };
@@ -25,6 +38,7 @@ function writeParams(f: Filters) {
   const p = new URLSearchParams();
   if (f.q) p.set("q", f.q);
   for (const g of f.genres) p.append("show", g);
+  for (const y of f.years) p.append("year", y);
   for (const id of f.pubs) p.append("pub", id);
   for (const name of f.authors) p.append("author", name);
   const search = p.toString();
@@ -62,6 +76,7 @@ function Facet({
   onChange,
   initial,
   step,
+  bars = false,
   s,
 }: {
   title: string;
@@ -70,9 +85,11 @@ function Facet({
   onChange: (next: string[]) => void;
   initial: number;
   step: number;
+  bars?: boolean;
   s: Strings;
 }) {
   const [limit, setLimit] = useState(initial);
+  const max = Math.max(1, ...items.map((i) => i.n));
   const top = items.slice(0, limit);
   const visible = [...top, ...items.filter((i) => selected.includes(i.id) && !top.includes(i))];
   return (
@@ -87,6 +104,7 @@ function Facet({
           <input type="checkbox" checked={selected.includes(i.id)} onChange={() => onChange(toggle(selected, i.id))} />
           <span className="name">{i.label}</span>
           <span className="count">{i.n}</span>
+          {bars && <span className="bar" style={{ "--share": i.n / max } as React.CSSProperties} />}
         </label>
       ))}
       {(items.length > limit || limit > initial) && (
@@ -131,9 +149,18 @@ function Logo({ id, name }: { id: string; name: string }) {
   );
 }
 
-function Entry({ a, lang }: { a: Article; lang: Lang }) {
+function Entry({ a, lang, compact }: { a: Article; lang: Lang; compact: boolean }) {
   const s = t(lang);
   const pub = publicationById.get(a.publication);
+  if (compact)
+    return (
+      <article className="entry compact" title={pub?.name}>
+        <Logo id={a.publication} name={pub?.name ?? a.publication} />
+        <h3 lang="sv">{a.url ? <a href={a.url}>{a.title}</a> : a.title}</h3>
+        <span className="authors">{a.authors.join(", ")}</span>
+        <time dateTime={a.date}>{formatDay(a.date, lang)}</time>
+      </article>
+    );
   return (
     <article className="entry">
       <Logo id={a.publication} name={pub?.name ?? a.publication} />
@@ -156,17 +183,35 @@ function Entry({ a, lang }: { a: Article; lang: Lang }) {
   );
 }
 
+/** Pieces grouped by month, newest first; a piece dated only by year is grouped under its year. */
+function months(pieces: Article[]): [string, Article[]][] {
+  const groups: [string, Article[]][] = [];
+  for (const a of pieces) {
+    const key = monthOf(a);
+    const last = groups.at(-1);
+    if (last && last[0] === key) last[1].push(a);
+    else groups.push([key, [a]]);
+  }
+  return groups;
+}
+
 export function App({ lang }: { lang: Lang }) {
   const s = t(lang);
   // The server renders the unfiltered list; the browser then applies the address's filters.
   const [f, setF] = useState<Filters>(noFilters);
   const [loaded, setLoaded] = useState(false);
   const [panelOpen, setPanelOpen] = useState(false);
+  const [compact, setCompact] = useState(false);
   const set = (patch: Partial<Filters>) => setF((prev) => ({ ...prev, ...patch }));
 
   useEffect(() => {
     setF(readParams());
     setLoaded(true);
+    try {
+      setCompact(localStorage.getItem("compact") === "1");
+    } catch {
+      // Without storage the list starts in full.
+    }
   }, []);
 
   useEffect(() => {
@@ -174,28 +219,29 @@ export function App({ lang }: { lang: Lang }) {
   }, [f, loaded]);
 
   // Each facet counts what the filters above it leave.
-  const { genreItems, pubItems, authorItems, shown } = useMemo(() => {
+  const { genreItems, yearItems, pubItems, authorItems, shown } = useMemo(() => {
     const byQuery = articles.filter((a) => matches(a, f.q.trim(), lang));
     const genreItems = genres.map((g) => ({ id: g, label: g === "opinion" ? s.opinion : s.news, n: byQuery.filter((a) => genreOf(a) === g).length }));
     const byGenre = f.genres.length ? byQuery.filter((a) => f.genres.includes(genreOf(a))) : byQuery;
-    const pubItems = tally(byGenre, (a) => [a.publication], (id) => publicationById.get(id)?.name ?? id, f.pubs);
-    const byPub = f.pubs.length ? byGenre.filter((a) => f.pubs.includes(a.publication)) : byGenre;
+    const yearItems = tally(byGenre, (a) => [yearOf(a)], (y) => y, f.years).sort((x, y) => y.id.localeCompare(x.id));
+    const byYear = f.years.length ? byGenre.filter((a) => f.years.includes(yearOf(a))) : byGenre;
+    const pubItems = tally(byYear, (a) => [a.publication], (id) => publicationById.get(id)?.name ?? id, f.pubs);
+    const byPub = f.pubs.length ? byYear.filter((a) => f.pubs.includes(a.publication)) : byYear;
     const authorItems = tally(byPub, (a) => a.authors, (name) => name, f.authors);
     const shown = f.authors.length ? byPub.filter((a) => a.authors.some((name) => f.authors.includes(name))) : byPub;
-    return { genreItems, pubItems, authorItems, shown };
+    return { genreItems, yearItems, pubItems, authorItems, shown };
   }, [f, lang, s]);
 
-  const active = f.genres.length + f.pubs.length + f.authors.length;
+  const active = f.genres.length + f.years.length + f.pubs.length + f.authors.length;
   const filtered = f.q !== "" || active > 0;
-  const other: Lang = lang === "en" ? "sv" : "en";
   // Remembers the choice, and keeps the filters across the switch.
   const remember = (l: Lang) => (e: React.MouseEvent<HTMLAnchorElement>) => {
     e.currentTarget.href = paths[l] + window.location.search;
-    try {
-      localStorage.setItem("lang", l);
-    } catch {
-      // Private browsing may refuse storage; the link still works.
-    }
+    store("lang", l);
+  };
+  const switchTo = (l: Lang) => {
+    store("lang", l);
+    window.location.href = paths[l] + window.location.search;
   };
 
   return (
@@ -210,9 +256,34 @@ export function App({ lang }: { lang: Lang }) {
               by skagedal.tech
             </a>
           </p>
-          <a className="lang-switch" href={paths[other]} hrefLang={other} lang={other} onClick={remember(other)}>
-            {other === "sv" ? "Svenska" : "English"}
-          </a>
+          <div className="settings">
+            <button
+              type="button"
+              role="switch"
+              className="switch"
+              aria-checked={compact}
+              onClick={() => {
+                setCompact(!compact);
+                store("compact", compact ? "0" : "1");
+              }}
+            >
+              <span className="track" aria-hidden="true">
+                <span className="thumb" />
+              </span>
+              {s.compact}
+            </button>
+            <label className="lang-select">
+              <span className="visually-hidden">{s.language}</span>
+              <select value={lang} onChange={(e) => switchTo(e.target.value as Lang)}>
+                <option value="en" lang="en">
+                  English
+                </option>
+                <option value="sv" lang="sv">
+                  Svenska
+                </option>
+              </select>
+            </label>
+          </div>
         </nav>
       </header>
 
@@ -220,12 +291,17 @@ export function App({ lang }: { lang: Lang }) {
         <aside className="about">
           <div className="sticky">
             <h1 className="visually-hidden">{s.title}</h1>
-            <p className="intro">{s.intro(articles.length, publicationById.size)}</p>
-            <p className="note">{s.titlesNote}</p>
-            <p className="credits">
-              {s.collectedBy} <a href="https://skagedal.tech/">Simon Kågedal</a>
-              <br />
-              <a href={repo}>{s.source}</a>
+            <p className="intro">{s.intro}</p>
+            <p className="note">
+              {s.about.map((part, i) =>
+                typeof part === "string" ? (
+                  <Fragment key={i}>{part}</Fragment>
+                ) : (
+                  <a key={i} href={links[part.href]}>
+                    {part.text}
+                  </a>
+                ),
+              )}
             </p>
           </div>
         </aside>
@@ -260,6 +336,7 @@ export function App({ lang }: { lang: Lang }) {
                   </label>
                 ))}
               </fieldset>
+              <Facet title={s.year} items={yearItems} selected={f.years} onChange={(years) => set({ years })} initial={8} step={Infinity} bars s={s} />
               <Facet title={s.publications} items={pubItems} selected={f.pubs} onChange={(pubs) => set({ pubs })} initial={8} step={Infinity} s={s} />
               <Facet title={s.authors} items={authorItems} selected={f.authors} onChange={(authors) => set({ authors })} initial={8} step={25} s={s} />
             </div>
@@ -267,12 +344,19 @@ export function App({ lang }: { lang: Lang }) {
         </aside>
 
         <main>
-          <section className="entries">
-            {shown.map((a) => (
-              <Entry key={a.id} a={a} lang={lang} />
+          <div className={compact ? "entries compact" : "entries"}>
+            {months(shown).map(([key, pieces]) => (
+              <section key={key} className="month" aria-labelledby={`m-${key}`}>
+                <h2 id={`m-${key}`}>{formatMonth(key, lang)}</h2>
+                <div className="list">
+                  {pieces.map((a) => (
+                    <Entry key={a.id} a={a} lang={lang} compact={compact} />
+                  ))}
+                </div>
+              </section>
             ))}
             {shown.length === 0 && <p className="none">{s.none}</p>}
-          </section>
+          </div>
 
           <footer className="site-footer">
             <p className="languages">
