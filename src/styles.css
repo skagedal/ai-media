@@ -265,6 +265,21 @@ main {
   padding: 0.5rem 0.75rem;
 }
 
+.search .hint {
+  display: block;
+  margin-top: 0.3rem;
+  font-size: 0.75rem;
+  line-height: 1.4;
+  color: var(--muted);
+}
+
+mark {
+  color: inherit;
+  background: color-mix(in oklch, oklch(0.85 0.17 90) 45%, transparent);
+  border-radius: 2px;
+  box-shadow: 0 0 0 1px color-mix(in oklch, oklch(0.85 0.17 90) 45%, transparent);
+}
+
 .status-row {
   display: flex;
   justify-content: space-between;

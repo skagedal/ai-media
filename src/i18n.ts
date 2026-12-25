@@ -3,7 +3,7 @@ import type { Lang } from "./data";
 export const paths: Record<Lang, string> = { en: "/", sv: "/sv/" };
 export const locales: Record<Lang, string> = { en: "en-GB", sv: "sv-SE" };
 
-/** Plain text, or a link to the contact page or the repository. */
+/** Plain text, a paragraph break ("\n"), or a link to the contact page or the repository. */
 export type AboutPart = string | { href: "contact" | "repo"; text: string };
 
 const strings = {
@@ -12,14 +12,16 @@ const strings = {
     description: "What is written in Swedish newspapers and magazines about artificial intelligence and its risks: news, editorials, op-eds and columns, some with a short summary.",
     intro: "What is written in Swedish newspapers and magazines about artificial intelligence and the risks it brings.",
     about: [
-      "The selection is curated and summarised with the help of AI. Titles are as published, in Swedish. A summary is missing where I don't have access to the piece. Updates are made continually, but not automatically. ",
+      "The selection is curated and summarised with the help of AI. Titles are as published, in Swedish. A summary is missing where I don't have access to the piece. Updates are made continually, but not automatically.",
+      "\n",
       { href: "contact", text: "Contact me" },
       " for additions, corrections and comments. Or contribute on ",
       { href: "repo", text: "GitHub" },
       ".",
     ] as AboutPart[],
     search: "Search",
-    searchPlaceholder: "Search titles, authors and summaries",
+    searchPlaceholder: "Search",
+    searchHint: "Searches titles, authors and summaries",
     all: "All",
     opinion: "Opinion",
     news: "News",
@@ -53,14 +55,16 @@ const strings = {
     description: "Vad som skrivs i svenska tidningar och tidskrifter om artificiell intelligens och dess risker: nyheter, ledare, debattartiklar och krönikor, en del med en kort sammanfattning.",
     intro: "Vad som skrivs i svenska tidningar och tidskrifter om artificiell intelligens och riskerna med den.",
     about: [
-      "Urvalet är kurerat och sammanfattat med hjälp av AI. Rubrikerna är som de publicerades. Sammanfattning saknas där jag saknar tillgång till artikeln. Uppdateringar sker fortlöpande, men inte automatiskt. ",
+      "Urvalet är kurerat och sammanfattat med hjälp av AI. Rubrikerna är som de publicerades. Sammanfattning saknas där jag saknar tillgång till artikeln. Uppdateringar sker fortlöpande, men inte automatiskt.",
+      "\n",
       { href: "contact", text: "Kontakta mig" },
       " för tillägg, rättningar och kommentarer. Eller bidra via ",
       { href: "repo", text: "GitHub" },
       ".",
     ] as AboutPart[],
     search: "Sök",
-    searchPlaceholder: "Sök bland rubriker, skribenter och sammanfattningar",
+    searchPlaceholder: "Sök",
+    searchHint: "Söker i rubriker, skribenter och sammanfattningar",
     all: "Alla",
     opinion: "Opinion",
     news: "Nyheter",

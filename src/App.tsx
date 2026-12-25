@@ -1,6 +1,6 @@
 import { Fragment, useEffect, useMemo, useRef, useState } from "react";
 import { articles, opinionTypes, publicationById, type Article, type Lang } from "./data";
-import { formatDate, formatDay, formatMonth, paths, t, type Strings } from "./i18n";
+import { formatDate, formatDay, formatMonth, paths, t, type AboutPart, type Strings } from "./i18n";
 
 type Genre = "opinion" | "news";
 const genres: Genre[] = ["opinion", "news"];
@@ -43,6 +43,15 @@ function writeParams(f: Filters) {
   for (const name of f.authors) p.append("author", name);
   const search = p.toString();
   window.history.replaceState(null, "", search ? `?${search}` : window.location.pathname);
+}
+
+const searchWords = (q: string) => q.trim().split(/\s+/).filter(Boolean);
+
+/** Marks every occurrence of the search words, ignoring case. */
+function highlight(text: string, words: string[]) {
+  if (words.length === 0) return text;
+  const escaped = words.map((w) => w.replace(/[.*+?^${}()|[\]\\]/g, "\\$&")).sort((x, y) => y.length - x.length);
+  return text.split(new RegExp(`(${escaped.join("|")})`, "giu")).map((part, i) => (i % 2 ? <mark key={i}>{part}</mark> : part));
 }
 
 function matches(a: Article, q: string, lang: Lang) {
@@ -149,14 +158,15 @@ function Logo({ id, name }: { id: string; name: string }) {
   );
 }
 
-function Entry({ a, lang, compact }: { a: Article; lang: Lang; compact: boolean }) {
+function Entry({ a, lang, compact, words }: { a: Article; lang: Lang; compact: boolean; words: string[] }) {
   const s = t(lang);
   const pub = publicationById.get(a.publication);
+  const title = highlight(a.title, words);
   if (compact)
     return (
       <article className="entry compact" title={pub?.name}>
         <Logo id={a.publication} name={pub?.name ?? a.publication} />
-        <h3 lang="sv">{a.url ? <a href={a.url}>{a.title}</a> : a.title}</h3>
+        <h3 lang="sv">{a.url ? <a href={a.url}>{title}</a> : title}</h3>
         <span className="authors">{a.authors.join(", ")}</span>
         <time dateTime={a.date}>{formatDay(a.date, lang)}</time>
       </article>
@@ -165,7 +175,7 @@ function Entry({ a, lang, compact }: { a: Article; lang: Lang; compact: boolean 
     <article className="entry">
       <Logo id={a.publication} name={pub?.name ?? a.publication} />
       <div className="body">
-        <h3 lang="sv">{a.url ? <a href={a.url}>{a.title}</a> : a.title}</h3>
+        <h3 lang="sv">{a.url ? <a href={a.url}>{title}</a> : title}</h3>
         <p className="meta">
           <time dateTime={a.date}>{formatDate(a.date, lang)}</time>
           <span>{pub?.name ?? a.publication}</span>
@@ -177,10 +187,20 @@ function Entry({ a, lang, compact }: { a: Article; lang: Lang; compact: boolean 
             {s.by} {a.authors.join(", ")}
           </p>
         )}
-        {a.summary?.[lang] && <p className="summary">{a.summary[lang]}</p>}
+        {a.summary?.[lang] && <p className="summary">{highlight(a.summary[lang], words)}</p>}
       </div>
     </article>
   );
+}
+
+/** The about text split into paragraphs at each "\n". */
+function paragraphs(parts: AboutPart[]): AboutPart[][] {
+  const result: AboutPart[][] = [[]];
+  for (const part of parts) {
+    if (part === "\n") result.push([]);
+    else result[result.length - 1].push(part);
+  }
+  return result;
 }
 
 /** Pieces grouped by month, newest first; a piece dated only by year is grouped under its year. */
@@ -232,6 +252,7 @@ export function App({ lang }: { lang: Lang }) {
     return { genreItems, yearItems, pubItems, authorItems, shown };
   }, [f, lang, s]);
 
+  const words = useMemo(() => searchWords(f.q), [f.q]);
   const active = f.genres.length + f.years.length + f.pubs.length + f.authors.length;
   const filtered = f.q !== "" || active > 0;
   // Remembers the choice, and keeps the filters across the switch.
@@ -292,17 +313,19 @@ export function App({ lang }: { lang: Lang }) {
           <div className="sticky">
             <h1 className="visually-hidden">{s.title}</h1>
             <p className="intro">{s.intro}</p>
-            <p className="note">
-              {s.about.map((part, i) =>
-                typeof part === "string" ? (
-                  <Fragment key={i}>{part}</Fragment>
-                ) : (
-                  <a key={i} href={links[part.href]}>
-                    {part.text}
-                  </a>
-                ),
-              )}
-            </p>
+            {paragraphs(s.about).map((parts, p) => (
+              <p key={p} className="note">
+                {parts.map((part, i) =>
+                  typeof part === "string" ? (
+                    <Fragment key={i}>{part}</Fragment>
+                  ) : (
+                    <a key={i} href={links[part.href]}>
+                      {part.text}
+                    </a>
+                  ),
+                )}
+              </p>
+            ))}
           </div>
         </aside>
 
@@ -310,7 +333,16 @@ export function App({ lang }: { lang: Lang }) {
           <form className="sticky" role="search" onSubmit={(e) => e.preventDefault()}>
             <label className="search">
               <span className="visually-hidden">{s.search}</span>
-              <input type="search" value={f.q} placeholder={s.searchPlaceholder} onChange={(e) => set({ q: e.target.value })} />
+              <input
+                type="search"
+                value={f.q}
+                placeholder={s.searchPlaceholder}
+                aria-describedby="search-hint"
+                onChange={(e) => set({ q: e.target.value })}
+              />
+              <span id="search-hint" className="hint">
+                {s.searchHint}
+              </span>
             </label>
             <div className="status-row">
               <p className="status" aria-live="polite">
@@ -350,7 +382,7 @@ export function App({ lang }: { lang: Lang }) {
                 <h2 id={`m-${key}`}>{formatMonth(key, lang)}</h2>
                 <div className="list">
                   {pieces.map((a) => (
-                    <Entry key={a.id} a={a} lang={lang} compact={compact} />
+                    <Entry key={a.id} a={a} lang={lang} compact={compact} words={words} />
                   ))}
                 </div>
               </section>
