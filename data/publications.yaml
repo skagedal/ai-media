@@ -91,3 +91,138 @@
   name: Humanisten
   kind: magazine
   url: https://humanisterna.se/
+
+- id: affarsvarlden
+  name: Affärsvärlden
+  kind: magazine
+  url: https://www.affarsvarlden.se/
+
+- id: arbetet
+  name: Arbetet
+  kind: newspaper
+  url: https://arbetet.se/
+
+- id: axess
+  name: Axess
+  kind: magazine
+  url: https://www.axess.se/
+
+- id: borskollen
+  name: Börskollen
+  kind: news-site
+  url: https://www.borskollen.se/
+
+- id: computer-sweden
+  name: Computer Sweden
+  kind: magazine
+  url: https://computersweden.se/
+
+- id: curie
+  name: Curie
+  kind: magazine
+  url: https://www.tidningencurie.se/
+
+- id: dagen
+  name: Dagen
+  kind: newspaper
+  url: https://www.dagen.se/
+
+- id: dagens-arena
+  name: Dagens Arena
+  kind: magazine
+  url: https://www.dagensarena.se/
+
+- id: dagens-samhalle
+  name: Dagens Samhälle
+  kind: magazine
+  url: https://www.dagenssamhalle.se/
+
+- id: efn
+  name: EFN
+  kind: news-site
+  url: https://www.efn.se/
+
+- id: ekonomisk-debatt
+  name: Ekonomisk Debatt
+  kind: magazine
+  url: https://www.nationalekonomi.se/ekonomiskdebatt
+
+- id: etc
+  name: Dagens ETC
+  kind: newspaper
+  url: https://www.etc.se/
+
+- id: filosofisk-tidskrift
+  name: Filosofisk tidskrift
+  kind: magazine
+  url: https://filosofisktidskrift.se/
+
+- id: filter
+  name: Magasinet Filter
+  kind: magazine
+  url: https://magasinetfilter.se/
+
+- id: fof
+  name: Forskning & Framsteg
+  kind: magazine
+  url: https://fof.se/
+
+- id: fokus
+  name: Fokus
+  kind: magazine
+  url: https://www.fokus.se/
+
+- id: forskarvarlden
+  name: ForskarVärlden
+  kind: magazine
+  url: http://www.forskarvärlden.se/
+
+- id: forskning-se
+  name: forskning.se
+  kind: news-site
+  url: https://www.forskning.se/
+
+- id: fysikaktuellt
+  name: Fysikaktuellt
+  kind: magazine
+  url: http://www.fysikersamfundet.se/
+
+- id: hbl
+  name: Hufvudstadsbladet
+  kind: newspaper
+  url: https://www.hbl.fi/
+
+- id: kit
+  name: KIT
+  kind: news-site
+  url: https://kit.se/
+
+- id: m3
+  name: M3
+  kind: magazine
+  url: https://m3.idg.se/
+
+- id: placera
+  name: Placera
+  kind: news-site
+  url: https://www.placera.se/
+
+- id: realtid
+  name: Realtid
+  kind: news-site
+  url: https://www.realtid.se/
+
+- id: respons
+  name: Respons
+  kind: magazine
+  url: https://tidskriftenrespons.se/
+
+- id: smedjan
+  name: Smedjan
+  kind: magazine
+  url: https://smedjan.com/
+
+- id: svensk-tidskrift
+  name: Svensk Tidskrift
+  kind: magazine
+  url: https://www.svensktidskrift.se/

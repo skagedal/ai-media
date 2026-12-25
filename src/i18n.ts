@@ -6,9 +6,9 @@ export const locales: Record<Lang, string> = { en: "en-GB", sv: "sv-SE" };
 const strings = {
   en: {
     title: "AI in Swedish media",
-    description: "What Swedish newspapers and magazines write about artificial intelligence and its risks: news, editorials, op-eds and columns, most with a short summary.",
+    description: "What Swedish newspapers and magazines write about artificial intelligence and its risks: news, editorials, op-eds and columns, some with a short summary.",
     intro: (n: number, pubs: number) =>
-      `What Swedish newspapers and magazines write about artificial intelligence and the risks it brings. ${n} pieces from ${pubs} publications, most with a short summary.`,
+      `What Swedish newspapers and magazines write about artificial intelligence and the risks it brings. ${n} pieces from ${pubs} publications, some with a short summary.`,
     titlesNote: "Titles are as published, in Swedish. The summaries are written for this collection; follow the links to read the pieces.",
     search: "Search",
     searchPlaceholder: "Search titles, authors and summaries",
@@ -38,9 +38,9 @@ const strings = {
   },
   sv: {
     title: "AI i svenska medier",
-    description: "Vad svenska tidningar och tidskrifter skriver om artificiell intelligens och dess risker: nyheter, ledare, debattartiklar och krönikor, de flesta med en kort sammanfattning.",
+    description: "Vad svenska tidningar och tidskrifter skriver om artificiell intelligens och dess risker: nyheter, ledare, debattartiklar och krönikor, en del med en kort sammanfattning.",
     intro: (n: number, pubs: number) =>
-      `Vad svenska tidningar och tidskrifter skriver om artificiell intelligens och riskerna med den. ${n} texter från ${pubs} publikationer, de flesta med en kort sammanfattning.`,
+      `Vad svenska tidningar och tidskrifter skriver om artificiell intelligens och riskerna med den. ${n} texter från ${pubs} publikationer, en del med en kort sammanfattning.`,
     titlesNote: "Rubrikerna är som de publicerades. Sammanfattningarna är skrivna för den här samlingen; följ länkarna för att läsa texterna.",
     search: "Sök",
     searchPlaceholder: "Sök bland rubriker, skribenter och sammanfattningar",
