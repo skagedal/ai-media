@@ -279,7 +279,7 @@ export function App({ lang }: { lang: Lang }) {
               ai-media
             </a>{" "}
             <a className="by" href="https://skagedal.tech/">
-              by skagedal.tech
+              {s.byline}
             </a>
           </p>
           <div className="settings">
