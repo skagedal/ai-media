@@ -187,7 +187,12 @@ function Entry({ a, lang, compact, words }: { a: Article; lang: Lang; compact: b
             {s.by} {a.authors.join(", ")}
           </p>
         )}
-        {a.summary?.[lang] && <p className="summary">{highlight(a.summary[lang], words)}</p>}
+        {a.summary?.[lang] && (
+          <p className="summary">
+            <span className="summary-label">{s.summaryLabel}</span>{" "}
+            {highlight(a.summary[lang], words)}
+          </p>
+        )}
       </div>
     </article>
   );
