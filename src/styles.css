@@ -1,0 +1,306 @@
+/* After skagedal.tech: the slate palette, system sans-serif, a 48rem column. */
+
+:root {
+  color-scheme: light dark;
+  --background: oklch(1 0 0);
+  --foreground: oklch(0.129 0.042 264.695);
+  --text: oklch(0.278 0.033 256.848); /* gray-800 */
+  --muted: oklch(0.554 0.046 257.417);
+  --subtle: oklch(0.446 0.03 256.802); /* gray-600 */
+  --surface: oklch(0.968 0.007 247.896);
+  --border: oklch(0.929 0.013 255.508);
+  --link: oklch(0.546 0.245 262.881); /* blue-600 */
+  --ring: oklch(0.704 0.04 256.788);
+}
+
+@media (prefers-color-scheme: dark) {
+  :root {
+    --background: oklch(0.129 0.042 264.695);
+    --foreground: oklch(0.984 0.003 247.858);
+    --text: oklch(0.928 0.006 264.531); /* gray-200 */
+    --muted: oklch(0.704 0.04 256.788);
+    --subtle: oklch(0.551 0.027 264.364);
+    --surface: oklch(0.208 0.042 265.755);
+    --border: oklch(1 0 0 / 10%);
+    --link: oklch(0.707 0.165 254.624); /* blue-400 */
+    --ring: oklch(0.551 0.027 264.364);
+  }
+}
+
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+}
+
+html {
+  -webkit-text-size-adjust: 100%;
+}
+
+body {
+  margin: 0;
+  background: var(--background);
+  color: var(--foreground);
+  font-family: ui-sans-serif, system-ui, sans-serif, "Apple Color Emoji", "Segoe UI Emoji";
+  line-height: 1.5;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+a {
+  color: var(--link);
+  text-decoration: none;
+  text-underline-offset: 2px;
+}
+
+a:hover {
+  text-decoration: underline;
+}
+
+:focus-visible {
+  outline: 2px solid color-mix(in oklch, var(--ring) 50%, transparent);
+  outline-offset: 2px;
+}
+
+.page {
+  max-width: 48rem;
+  margin: 0 auto;
+  padding: 0 1rem;
+}
+
+@media (min-width: 640px) {
+  .page {
+    padding: 0 1.5rem;
+  }
+}
+
+/* Header and footer, as on the blog. */
+
+.site-header {
+  border-bottom: 1px solid var(--border);
+}
+
+.site-header nav {
+  display: flex;
+  justify-content: space-between;
+  align-items: baseline;
+  padding: 1rem;
+}
+
+.site-header .home {
+  color: inherit;
+  font-weight: 600;
+  letter-spacing: -0.025em;
+}
+
+.site-header .home:hover {
+  text-decoration: none;
+  opacity: 0.8;
+}
+
+.site-header .lang-switch {
+  font-size: 0.875rem;
+  color: var(--muted);
+}
+
+.site-header .lang-switch:hover {
+  color: var(--foreground);
+  text-decoration: none;
+}
+
+main {
+  padding: 1rem;
+}
+
+h1 {
+  margin: 2rem 0 1.25rem;
+  font-size: 2.25rem;
+  line-height: 1.1;
+  font-weight: 700;
+  letter-spacing: -0.025em;
+}
+
+.intro {
+  margin: 0 0 0.75rem;
+  color: var(--text);
+  font-size: 1.0625rem;
+}
+
+.note {
+  margin: 0 0 2rem;
+  color: var(--subtle);
+  font-size: 0.875rem;
+}
+
+/* Filters */
+
+.filters {
+  display: grid;
+  gap: 0.75rem;
+  margin: 0 0 2rem;
+  padding-bottom: 1.25rem;
+  border-bottom: 1px solid var(--border);
+}
+
+.filters input,
+.filters select,
+.segmented button {
+  font: inherit;
+  font-size: 0.9375rem;
+  color: var(--foreground);
+  background: var(--background);
+  border: 1px solid var(--border);
+  border-radius: 0.5rem;
+}
+
+.filters input[type="search"] {
+  width: 100%;
+  padding: 0.55rem 0.75rem;
+}
+
+.controls {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.75rem;
+  align-items: center;
+}
+
+.segmented {
+  display: inline-flex;
+}
+
+.segmented button {
+  padding: 0.4rem 0.85rem;
+  cursor: pointer;
+  border-radius: 0;
+  margin-left: -1px;
+}
+
+.segmented button:first-child {
+  border-radius: 0.5rem 0 0 0.5rem;
+  margin-left: 0;
+}
+
+.segmented button:last-child {
+  border-radius: 0 0.5rem 0.5rem 0;
+}
+
+.segmented button[aria-checked="true"] {
+  background: var(--surface);
+  font-weight: 600;
+  position: relative;
+}
+
+.select select {
+  padding: 0.4rem 0.6rem;
+  max-width: 100%;
+}
+
+.status {
+  margin: 0;
+  display: flex;
+  gap: 0.75rem;
+  align-items: baseline;
+  font-size: 0.875rem;
+  color: var(--subtle);
+}
+
+.link {
+  font: inherit;
+  padding: 0;
+  border: 0;
+  background: none;
+  color: var(--link);
+  cursor: pointer;
+}
+
+.link:hover {
+  text-decoration: underline;
+}
+
+/* Entries, like the blog's list of posts. */
+
+.entries {
+  display: grid;
+  gap: 2rem;
+}
+
+.entry h3 {
+  margin: 0;
+  font-size: 1.375rem;
+  line-height: 1.3;
+  font-weight: 600;
+  letter-spacing: -0.025em;
+}
+
+.meta {
+  margin: 0.25rem 0 0;
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0 0.5rem;
+  font-size: 0.875rem;
+  color: var(--subtle);
+}
+
+.meta > * + *::before {
+  content: "·";
+  margin-right: 0.5rem;
+}
+
+.paywall {
+  color: var(--muted);
+}
+
+.authors {
+  margin: 0.15rem 0 0;
+  font-size: 0.875rem;
+  color: var(--subtle);
+}
+
+.summary {
+  margin: 0.5rem 0 0;
+  line-height: 1.5rem;
+  color: var(--text);
+}
+
+.none {
+  color: var(--subtle);
+}
+
+.site-footer {
+  margin: 3rem 0 1.5rem;
+  padding: 1.5rem 1rem 0;
+  border-top: 1px solid var(--border);
+  display: grid;
+  justify-items: center;
+  gap: 0.5rem;
+  color: var(--muted);
+  font-size: 0.9375rem;
+  text-align: center;
+}
+
+.site-footer p {
+  margin: 0;
+}
+
+.languages {
+  display: flex;
+  gap: 0.6rem;
+}
+
+.languages strong {
+  color: var(--foreground);
+  font-weight: 600;
+}
+
+.visually-hidden {
+  position: absolute;
+  width: 1px;
+  height: 1px;
+  padding: 0;
+  margin: -1px;
+  overflow: hidden;
+  clip: rect(0 0 0 0);
+  white-space: nowrap;
+  border: 0;
+}
