@@ -616,7 +616,7 @@ mark {
   border-left: 2px solid var(--border);
   line-height: 1.5rem;
   font-size: 0.9375rem;
-  color: var(--subtle);
+  color: var(--text);
 }
 
 .summary-label {
