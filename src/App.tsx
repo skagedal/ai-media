@@ -29,21 +29,24 @@ function Entry({ a, lang }: { a: Article; lang: Lang }) {
   const pub = publicationById.get(a.publication);
   return (
     <article className="entry">
-      <h3 lang="sv">
-        {a.url ? <a href={a.url}>{a.title}</a> : a.title}
-      </h3>
-      <p className="meta">
-        <time dateTime={a.date}>{formatDate(a.date, lang)}</time>
-        <span>{pub?.name ?? a.publication}</span>
-        <span>{s.types[a.type] ?? a.type}</span>
-        {a.access === "paywall" && <span className="paywall">{s.paywall}</span>}
-      </p>
-      {a.authors.length > 0 && (
-        <p className="authors">
-          {s.by} {a.authors.join(", ")}
+      <img className="logo" src={`/logos/${a.publication}.png`} alt="" width={40} height={40} loading="lazy" />
+      <div className="body">
+        <h3 lang="sv">
+          {a.url ? <a href={a.url}>{a.title}</a> : a.title}
+        </h3>
+        <p className="meta">
+          <time dateTime={a.date}>{formatDate(a.date, lang)}</time>
+          <span>{pub?.name ?? a.publication}</span>
+          <span>{s.types[a.type] ?? a.type}</span>
+          {a.access === "paywall" && <span className="paywall">{s.paywall}</span>}
         </p>
-      )}
-      {a.summary?.[lang] && <p className="summary">{a.summary[lang]}</p>}
+        {a.authors.length > 0 && (
+          <p className="authors">
+            {s.by} {a.authors.join(", ")}
+          </p>
+        )}
+        {a.summary?.[lang] && <p className="summary">{a.summary[lang]}</p>}
+      </div>
     </article>
   );
 }

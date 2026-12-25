@@ -225,6 +225,36 @@ h1 {
   gap: 2rem;
 }
 
+.entry {
+  display: grid;
+  grid-template-columns: 2.5rem minmax(0, 1fr);
+  gap: 0 1rem;
+  align-items: start;
+}
+
+/* The publication's own app icon; some are circles, some full-bleed squares. */
+.logo {
+  width: 2.5rem;
+  height: 2.5rem;
+  margin-top: 0.2rem;
+  border-radius: 0.5rem;
+  object-fit: cover;
+  background: var(--surface);
+  box-shadow: 0 0 0 1px var(--border);
+}
+
+@media (max-width: 480px) {
+  .entry {
+    grid-template-columns: 2rem minmax(0, 1fr);
+    gap: 0 0.75rem;
+  }
+
+  .logo {
+    width: 2rem;
+    height: 2rem;
+  }
+}
+
 .entry h3 {
   margin: 0;
   font-size: 1.375rem;
