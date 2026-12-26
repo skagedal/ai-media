@@ -2488,6 +2488,8 @@
 
 - id: sydsvenskan-2023-artificiell-intelligens
   title: 'DEBATT: ”Artificiell intelligens kan öka sannolikheten för kärnvapenkrig.”'
+  authors:
+  - Melissa Parke
   publication: sydsvenskan
   date: 2023-11-19
   type: op-ed
@@ -2497,7 +2499,6 @@
   summary:
     sv: 'G7:s uppförandekod från Hiroshimaprocessen, Joe Bidens presidentorder och Storbritanniens toppmöte om AI-säkerhet kritiseras för att inte ta upp AI i kärnvapensystem. Författarens poänger: AI i sensorer och målsökning kortar beslutstiden och ökar risken för felbedömningar; Stanislav Petrovs beslut 1983 hade kanske inte varit möjligt i dag. Ett bindande förbud mot autonoma dödliga vapen behövs. Alla stater bör skriva under FN:s konvention om kärnvapenförbud.'
     en: 'The G7''s Hiroshima Process code of conduct, Joe Biden''s executive order and Britain''s AI safety summit are criticised for ignoring AI in nuclear weapons systems. The writer''s points: AI in sensors and targeting shortens decision time and raises the risk of misjudgement; Stanislav Petrov''s 1983 decision might not be possible today. A binding ban on autonomous lethal weapons is needed. All states should sign the UN Treaty on the Prohibition of Nuclear Weapons.'
-  authors: []
 
 - id: fleischer-2023-aftonbladet-openai
   title: OpenAI-kaoset handlar om gud och miljarder
