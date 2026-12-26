@@ -6254,6 +6254,27 @@
     sv: 'Anthropic-matematikern Levent Alpöge har tillsammans med Claude kanske bevisat Riemannhypotesen, matematikens största olösta problem. Författarens poänger: Beviset är hittills bara kontrollerat av logikprogrammet Lean, och ingen människa kan läsa det. AI gör avancerad matematik tillgänglig för fler men forskningen mindre demokratisk, eftersom bara AI-företagen har de bästa modellerna. Det är intelligens, även om maskinerna inte tänker som vi.'
     en: 'Anthropic mathematician Levent Alpöge may, together with Claude, have proved the Riemann hypothesis, mathematics'' greatest unsolved problem. The writer''s points: The proof has so far only been checked by the logic program Lean, and no human can read it. AI makes advanced mathematics available to more people but research less democratic, since only the AI companies have the best models. It is intelligence, even if the machines do not think as we do.'
 
+- id: cervenka-2026-aftonbladet-nyheten
+  title: Nyheten som är större än Jensens comeback
+  authors:
+  - Andreas Cervenka
+  publication: aftonbladet
+  date: 2026-11-24
+  type: column
+  access: open
+  section: Kolumnister
+  url: https://www.aftonbladet.se/nyheter/kolumnister/a/ARdwRM/ai-teknologin-har-tagit-ytterligare-ett-sprang-som-chockar-experterna
+
+- id: granstrom-2026-expressen
+  title: 167 år gamla mattegåtan har fått en lösning av AI
+  authors:
+  - Helena Granström
+  publication: expressen
+  date: 2026-11-25
+  type: essay
+  section: Kultur
+  url: https://www.expressen.se/kultur/kulturdebatt/167-ar-gamla-mattegatan-har-fatt-en-losning-av-ai/
+
 - id: vinge-2026-arbetsvarlden
   title: Lita inte på Anthropics prospekt – ge facket AI-poliser istället
   authors:
@@ -7070,6 +7091,20 @@
   access: paywall
   section: Inrikes
   url: https://www.etc.se/inrikes/vaerldsledarna-varnar-foer-katastrof-ai-ministern-vill-luckra-upp-reglerna
+
+- id: gunther-2026-dn-ha
+  title: 'AI kan ha löst ännu ett millennieproblem: ”Ser en explosion i förmågan”'
+  authors:
+  - Maria Gunther
+  publication: dn
+  date: 2026-12-21
+  type: news
+  access: paywall
+  section: Världen
+  url: https://www.dn.se/varlden/ai-kan-ha-lost-annu-ett-millennieproblem-ser-en-explosion-i-formagan/
+  summary:
+    sv: OpenAI säger att deras AI har bevisat Birch och Swinnerton-Dyers förmodan, det tredje millennieproblemet som AI-modeller bevisat på tre månader. Bevisen är kontrollerade av logikprogram men ännu inte granskade av matematiker. Svante Linusson på KTH ser en explosion i AI:s matematiska förmåga, som också kan användas för att hitta sårbarheter i säkerhetssystem.
+    en: OpenAI says its AI has proved the Birch and Swinnerton-Dyer conjecture, the third Millennium Prize problem proved by AI models in three months. The proofs are checked by logic software but not yet reviewed by mathematicians. Svante Linusson at KTH sees an explosion in AI's mathematical ability, which can also be used to find vulnerabilities in security systems.
 
 - id: suhonen-2026-aftonbladet
   title: AI-bolagen spelar rysk roulett med vår framtid
