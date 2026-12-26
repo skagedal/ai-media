@@ -6598,15 +6598,6 @@
     sv: Anthropic inför nya säkerhetsspärrar som ska hindra att Claude-modellerna används för att ta sig in i samhällsviktiga säkerhetssystem, rapporterar BBC. Skyddet stärks för Claude Fable 5.2, Claude Opus 5.5 och Claude Mythos 5.2, säger chefsarkitekten Sam McCandlish, och användarvillkoren uppdateras. Veckan innan varnade NSA och flera techjättar för att de senaste modellerna kan hota viss krypteringsteknik.
     en: Anthropic is introducing new safeguards to prevent Claude models from being used to break into critical security systems, the BBC reports. Protection is strengthened for Claude Fable 5.2, Claude Opus 5.5 and Claude Mythos 5.2, says chief architect Sam McCandlish, and the terms of use are updated. The week before, the NSA and several tech giants warned that the latest models may threaten some encryption technology.
 
-- id: svd-2026-microsoft-tappar
-  title: 'Microsoft: Vi ”tappar kontrollen” över AI'
-  publication: svd
-  date: 2026-12-09
-  type: news
-  access: paywall
-  url: https://www.svd.se/a/JnJ8O7/microsoft-vi-tappar-kontrollen-over-ai
-  authors: []
-
 - id: regen-2026-aftonbladet-varnar
   title: 'Varnar: ”Ett språk vi inte kan förstå”'
   authors:
