@@ -4656,6 +4656,21 @@
   section: Artikel
   url: https://fof.se/
 
+- id: andersson-2026-dn
+  title: 'Vi är överens: Sverige måste ta AI och tillväxt på allvar'
+  authors:
+  - Magdalena Andersson
+  - Elisabeth Thand Ringqvist
+  publication: dn
+  date: 2026-08-20
+  type: op-ed
+  access: paywall
+  section: DN Debatt
+  url: https://www.dn.se/debatt/vi-ar-overens-sverige-maste-ta-ai-och-tillvaxt-pa-allvar/
+  summary:
+    sv: 'Partiledarna Magdalena Andersson (S) och Elisabeth Thand Ringqvist (C) vill att Sverige inte bara kliver på AI-tåget utan tar täten. AI ska stärka konkurrenskraften, höja kvaliteten i välfärden och göra Sverige säkrare, med mer fossilfri el och bättre omställning. Risker får en mening: globala regler mot okontrollerad eller destruktiv AI-användning.'
+    en: 'Party leaders Magdalena Andersson (S) and Elisabeth Thand Ringqvist (C) want Sweden not just to board the AI train but to lead it. AI should strengthen competitiveness, raise the quality of welfare and make Sweden safer, with more fossil-free power and better retraining. Risk gets one sentence: global rules against uncontrolled or destructive use of AI.'
+
 - id: slottner-2026-dn
   title: Fint att ni bryr er om AI, men var är era konkreta förslag?
   authors:
