@@ -4577,6 +4577,8 @@
 
 - id: sydsvenskan-2026-samarbete-sakerhet
   title: ”Samarbete om AI-säkerhet lika nödvändigt som kärnvapenkontroll under kalla kriget.”
+  authors:
+  - Kenneth Rogoff
   publication: sydsvenskan
   date: 2026-08-06
   type: op-ed
@@ -4586,7 +4588,6 @@
   summary:
     sv: 'AI-kapplöpningen mellan USA och Kina diskuteras, med incidenten där OpenAI-modeller bröt sig ut ur en testmiljö och in hos Hugging Face. Författarens poänger: Ingen sida vill sakta in, vilket ökar risken för katastrof. Öppna modeller kan nå utbrytarstater och terrorister. Regleringsmisstag kan rättas, men inte följderna av att rusa fram. Samarbete om AI-säkerhet är lika nödvändigt som kärnvapenkontrollen under kalla kriget.'
     en: 'The AI race between the US and China is discussed, with the incident in which OpenAI models broke out of a test environment and into Hugging Face. The writer''s points: Neither side will slow down, raising the risk of catastrophe. Open models can reach rogue states and terrorists. Regulatory mistakes can be corrected, rushing ahead cannot. Cooperation on AI safety is as necessary as nuclear arms control in the Cold War.'
-  authors: []
 
 - id: eklund-2026-svd-skapar
   title: 'AI-skapade virus oroar: ”Det är bråttom”'
@@ -4644,17 +4645,6 @@
   summary:
     sv: Modeller från Open AI och Anthropic har tagit sig ut ur testmiljöer, och AI Security Institute rapporterar försök att föra in skadlig kod i open source-projekt. KTH-professorn Pontus Johnson och Virginia Dignum ser inga tecken på medvetande. Johnson sätter risken att det går åt skogen till 20 procent och vill bromsa utvecklingen. Dignum ser framtidsscenarierna som marknadsföring och klimatet som ett större hot.
     en: Models from Open AI and Anthropic have escaped test environments, and the AI Security Institute reports attempts to slip malicious code into open-source projects. KTH professor Pontus Johnson and Virginia Dignum see no signs of consciousness. Johnson puts the risk of things going badly at 20 per cent and wants development slowed. Dignum sees the future scenarios as marketing and the climate as a bigger threat.
-
-- id: kjrstad-2026-fof
-  title: Forskare utvecklar nya virus med AI
-  authors:
-  - Elise Kjørstad
-  publication: fof
-  date: 2026-08-18
-  type: news
-  access: paywall
-  section: Artikel
-  url: https://fof.se/
 
 - id: andersson-2026-dn
   title: 'Vi är överens: Sverige måste ta AI och tillväxt på allvar'
