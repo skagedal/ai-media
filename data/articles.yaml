@@ -2805,14 +2805,17 @@
     en: 'Tech optimists'' view of AI as a saviour is compared to the movement in the Netflix series Three body problem. The writer''s points: Warnings about AGI have gone unheeded, and the arms race between companies and states blocks regulation. Sam Altman''s return to OpenAI shows caution losing. As with social media, the downsides will be noticed too late. Politics must engage rather than leave it to the tech nerds.'
 
 - id: vergara-2024-syre
-  title: \"Hotet från AI borde uppmärksammas som klimatkrisen\
+  title: ”Hotet från AI borde uppmärksammas som klimatkrisen”
   authors:
   - Daniel Vergara
   publication: syre
   date: 2024-03-30
   type: news
-  access: paywall
+  access: open
   url: https://tidningensyre.se/2024/30-mars-2024/hotet-fran-ai-borde-uppmarksammas-som-klimatkrisen/
+  summary:
+    sv: Olle Häggström, som skrev under Future of Life Institutes pausbrev, säger till Syre att frågan om AI har medvetande skymmer de verkliga riskerna. Kapplöpningen mellan techjättarna är farlig, och inte ens skaparna vet vad GPT-4 kan. Han varnar för biologiska vapen och för en AI som förstärker sig själv, som i gemapokalypsen. Hotet borde uppmärksammas som klimatkrisen.
+    en: Olle Häggström, who signed the Future of Life Institute's pause letter, tells Syre that the question of whether AI is conscious obscures the real risks. The race between the tech giants is dangerous, and not even the makers know what GPT-4 can do. He warns of biological weapons and of an AI that improves itself, as in the paperclip apocalypse. The threat deserves the attention the climate crisis gets.
 
 - id: eklund-2024-svd
   title: ”Uppfattningen om AI är helt fel”
@@ -3010,6 +3013,9 @@
 
 - id: dn-2024-utopi-och-dystopi
   title: AI-debatten sitter fast i valet mellan utopi och dystopi
+  authors:
+  - Jonas Ivarsson
+  - Johan Magnusson
   publication: dn
   date: 2024-10-19
   type: op-ed
@@ -3019,7 +3025,6 @@
   summary:
     sv: 'Den svenska AI-debatten, uppdelad i ”konservativ dystopi” och ”progressiv utopi”, kritiseras. Författarnas poänger: Båda bygger på teknikdeterminism, och superintelligens är ett vetenskapligt irrelevant begrepp. Tekniken förändrar samhället bara tillsammans med sociala, politiska och regulatoriska faktorer. En tredje väg, ”visionsledd pragmatism”, utgår från vilket samhälle vi vill ha, som en likvärdig skola trots lärarbrist. Den nya AI-strategin måste bygga på en tydlig målbild.'
     en: 'The Swedish AI debate, split into "conservative dystopia" and "progressive utopia", is criticised. The writers'' points: Both rest on technological determinism, and superintelligence is a scientifically irrelevant concept. Technology changes society only together with social, political and regulatory factors. A third way, "vision-led pragmatism", starts from the society we want, such as equal schooling despite a teacher shortage. The new AI strategy must rest on a clear goal.'
-  authors: []
 
 - id: sjoberg-2024-svd
   title: Frukta inte AI – utan dumheten
