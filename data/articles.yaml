@@ -2580,6 +2580,8 @@
 
 - id: svd-2023-musk-gates
   title: 'Skype-miljardärens AI-skräck: ”Alla kan dö”'
+  authors:
+  - Erik Wisterberg
   publication: svd
   date: 2023-11-27
   type: news
@@ -2588,7 +2590,6 @@
   summary:
     sv: Efter turbulensen kring Sam Altman på Open AI, och uppgifter om ett farligt genombrott, går SvD igenom vilka techprofiler som varnat för AI. Bill Gates, Altman och Anthropics Daniela Amodei skrev under Center for AI Safetys uttalande om utrotningsrisk. Elon Musk kallar AI en existentiell risk, och Jaan Tallinn säger att alla kan dö detta decennium. Marc Andreessen avfärdar AI-domedagsprofeterna som en sekt.
     en: After the turmoil around Sam Altman at Open AI, and reports of a dangerous breakthrough, SvD reviews which tech figures have warned about AI. Bill Gates, Altman and Anthropic's Daniela Amodei signed the Center for AI Safety's statement on extinction risk. Elon Musk calls AI an existential risk, and Jaan Tallinn says everyone could die this decade. Marc Andreessen dismisses AI doomers as a cult.
-  authors: []
 
 - id: svd-2023-forskare-max
   title: 'Forskare: Max Tegmark briljant men har fel fokus'
