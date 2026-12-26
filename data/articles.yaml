@@ -1474,8 +1474,12 @@
   publication: kvartal
   date: 2023-04-14
   type: broadcast
+  access: open
   section: Rak höger
   url: https://kvartal.se/rakhoger/poddar/ai-ett-existentiellt-hot-mot-manniskan/cG9zdDoxMjI3MDM
+  summary:
+    sv: 'Ivar Arpi samtalar i 77 minuter med Olle Häggström, som menar att rubrikerna om rysk roulette med mänsklighetens överlevnad är väl förankrade i vad han tror: det kan gå överstyr på kort sikt. De talar om skillnaden mellan AI-säkerhet och AI-etik, hur en AI kan ta makten genom manipulation, oväntade mål och drivkrafter, och vilken framtid som väntar om alignment lyckas.'
+    en: 'Ivar Arpi talks for 77 minutes with Olle Häggström, who says the headlines about Russian roulette with humanity''s survival are well grounded in what he believes: things could get out of hand soon. They discuss the difference between AI safety and AI ethics, how an AI could take power through manipulation, unexpected goals and drives, and the future that awaits if alignment succeeds.'
 
 - id: dahlen-2023-dn
   title: Hög tid att ta fram en plan för konsekvenserna med AI
