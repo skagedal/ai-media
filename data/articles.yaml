@@ -1929,6 +1929,9 @@
   type: op-ed
   access: paywall
   url: https://kvartal.se/kvartal/artiklar/openais-vd-talar-med-kluven-tunga/cG9zdDo3OTk3
+  summary:
+    sv: Häggström jämför Sam Altmans varsamma ord i senaten med hans uttalande 2015 om att AI troligen leder till världens undergång. Att OpenAI släppte GPT-4 trots att testerna av farliga förmågor krävde mer forskning liknar Manhattanprojektets provsprängning 1945. Risknivån är oacceptabel, och politikerna bör ta Altman på orden om reglering.
+    en: Häggström sets Sam Altman's careful words to the Senate against his 2015 remark that AI will most likely end the world. OpenAI releasing GPT-4 although its tests for dangerous capabilities called for more research is like the Manhattan Project's 1945 test. The level of risk is unacceptable, and politicians should take Altman at his word on regulation.
 
 - id: drevfjall-2023-expressen
   title: Experten slår larm – AI kan leda till utplåning
@@ -3006,6 +3009,9 @@
   access: paywall
   section: AI
   url: https://kvartal.se/artiklar/open-ai-visar-sitt-ratta-ansikte/
+  summary:
+    sv: Häggström menar att AI-utvecklingen inte mattats av, och att tidsskalorna för ett genombrott krymper till år. Säkerhetsforskningen hinner inte ikapp, så de största projekten behöver en nödbroms. OpenAI har under Sam Altman gått från idealistiska stadgar till kapplöpning, säkerhetsforskare har lämnat, och ett vinstdrivande OpenAI vore mycket farligt. Washington behöver starkare ryggrad.
+    en: Häggström argues that AI development has not slowed, and that timelines to a breakthrough are shrinking to years. Safety research is not catching up, so the largest projects need an emergency brake. Under Sam Altman OpenAI has moved from idealistic charter to race, safety researchers have left, and a for-profit OpenAI would be very dangerous. Washington needs more backbone.
 
 - id: dn-2024-utopi-och-dystopi
   title: AI-debatten sitter fast i valet mellan utopi och dystopi
@@ -3130,6 +3136,9 @@
   access: paywall
   section: AI
   url: https://kvartal.se/artiklar/nobelpristagaren-som-andrade-sig-om-ai/
+  summary:
+    sv: På Nobeldagen påminner Häggström om att pristagarna Geoffrey Hinton och Demis Hassabis båda skrivit under att AI kan utrota mänskligheten. Han tecknar kapplöpningen mellan Google DeepMind, OpenAI och Anthropic och menar att företagen inte kan reglera sig själva. Den svenska AI-kommissionens slutrapport ser bara konkurrenskraft och missar AI som global ödesfråga.
+    en: On Nobel day Häggström recalls that the laureates Geoffrey Hinton and Demis Hassabis have both signed that AI could wipe out humanity. He traces the race between Google DeepMind, OpenAI and Anthropic and argues the companies cannot regulate themselves. The Swedish AI Commission's final report sees only competitiveness and misses AI as a global question of fate.
 
 - id: campanello-2024-dn
   title: 'Geoffrey Hinton: ”Jag är inte optimistisk över mänsklighetens framtid”'
@@ -6408,9 +6417,12 @@
   publication: sydsvenskan
   date: 2026-12-04
   type: news
-  access: paywall
+  access: open
   section: Lund
   url: https://www.sydsvenskan.se/lund/lundastudenten-markus-28-satsar-allt-for-att-hejda-ai/
+  summary:
+    sv: Lundastudenten Markus Bengtsson väcktes av Hugging Face-incidenten, då OpenAI:s AI-agenter bröt sig fria under ett test, och ägnar nu all sin tid åt att få till en internationell paus. Han har demonstrerat i London och åker till Stockholm. Han överväger att hoppa av psykologistudierna. PauseAI Sverige demonstrerar på lördag i Stockholm och Malmö.
+    en: Lund student Markus Bengtsson was woken by the Hugging Face incident, when OpenAI's AI agents broke loose during a test, and now spends all his time working for an international pause. He has demonstrated in London and is going to Stockholm. He is considering dropping his psychology studies. PauseAI Sweden demonstrates on Saturday in Stockholm and Malmö.
 
 - id: syre-2026-samlingsregering
   title: Bred samlingsregering mot AI-hoten
