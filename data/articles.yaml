@@ -6952,13 +6952,17 @@
     en: After the G20 summit in Miami, where Finnish President Alexander Stubb predicted an AI catastrophe within six months, business minister Elisabeth Thand Ringqvist (C) says the warnings are not entirely unfounded. Sweden should invest in AI to withstand AI threats, and more global cooperation is needed. Sweden has not signed A Call for Control of Frontier AI Models, but the matter is being prepared.
 
 - id: breakit-2026-marten-wiman
-  title: 'Lovables första anställde slutar – varnar för AI-utvecklingen: ”Oroar mig”'
+  title: 'Lovables första anställde Mårten Wiman lämnar – varnar för AI-utvecklingen: ”Oroar mig”'
+  authors:
+  - Emil Widhagen
   publication: breakit
   date: 2026-12-18
   type: news
   access: open
   url: https://www.breakit.se/artikel/48342/lovables-forsta-anstallde-marten-wiman-lamnar-varnar-for-ai-utvecklingen-oroar-mig
-  authors: []
+  summary:
+    sv: Mårten Wiman, den första anställde på Lovable, lämnar bolaget efter tre år för att arbeta med AI-säkerhet. Han har byggt kontrollerna runt AI-modellen och skriver att modellerna blivit mer kraftfulla och självgående men inte säkrare. En agent som gör fel kan nu göra det mycket effektivare, och han oroar sig för vad det innebär när modellerna blir bättre.
+    en: Mårten Wiman, Lovable's first employee, is leaving the company after three years to work on AI safety. He built the controls around the AI model and writes that the models have become more powerful and autonomous but not safer. An agent that does the wrong thing can now do it far more effectively, and he worries about what that will mean as the models improve.
 
 - id: liljas-2026-svd-daniel
   title: 'Har ändrat sig om AI: ”Oerhört nära nu”'
@@ -7078,8 +7082,8 @@
   section: Ledare
   url: https://www.aftonbladet.se/ledare/a/dJmBoq/ai-bolagen-spelar-rysk-roulett-med-var-framtid
   summary:
-    sv: 'En ledarskribent frågar en AI-kunnig bekant hur stor risken är för allvarlig samhällsskada under 2027. Skribentens poänger: Risken att el, vatten, betalningar eller mataffärer slås ut är över 50 procent om utvecklingen inte bromsas inom sex månader. Marknadslogiken hindrar de som vet mest från att bromsa, så AI behöver ett globalt nödstopp, kanske nationalisering, och ett internationellt organ som IAEA. Regeringen är blåögt naiv inför datacenter som slukar elen.'
-    en: 'An editorial writer asks a knowledgeable acquaintance how great the risk of serious harm to society is in 2027. The writer''s points: The risk of power, water, payments or grocery stores being knocked out is above 50 percent unless development is slowed within six months. Market logic keeps those who know most from braking, so AI needs a global emergency stop, perhaps nationalisation, and an international body like the IAEA. The government is naively starry-eyed about data centres that devour the electricity.'
+    sv: 'Suhonen frågar en AI-kunnig bekant hur stor risken är för allvarlig samhällsskada under 2027. Suhonens poänger: Risken att el, vatten, betalningar eller mataffärer slås ut är över 50 procent om utvecklingen inte bromsas inom sex månader. Marknadslogiken hindrar de som vet mest från att bromsa, så AI behöver ett globalt nödstopp, kanske nationalisering, och ett internationellt organ som IAEA. Regeringen är blåögt naiv inför datacenter som slukar elen.'
+    en: 'Suhonen asks a knowledgeable acquaintance how great the risk of serious harm to society is in 2027. Suhonen''s points: The risk of power, water, payments or grocery stores being knocked out is above 50 percent unless development is slowed within six months. Market logic keeps those who know most from braking, so AI needs a global emergency stop, perhaps nationalisation, and an international body like the IAEA. The government is naively starry-eyed about data centres that devour the electricity.'
 
 - id: haggstrom-2026-ny-teknik
   title: Kristersson ser AI-guldet – men inte asteroiden som är på väg
@@ -7146,12 +7150,16 @@
 
 - id: breakit-2026-anthropic-sjalvforbattrande
   title: 'Anthropic: Självförbättrande AI kan vara här i sommar'
+  authors:
+  - Jonas Leijonhufvud
   publication: breakit
   date: 2026-12-22
   type: news
-  access: paywall
+  access: open
   url: https://www.breakit.se/artikel/48373/anthropic-sjalvforbattrande-ai-kan-vara-har-i-sommar
-  authors: []
+  summary:
+    sv: Anthropic bedömer enligt Financial Times att rekursiv självförbättring kan bli tekniskt möjlig i mitten av 2027. Kritiker befarar att AI då förbättras snabbare än forskare hinner granska. Dario Amodei vill ha en spärr på 14 dagar innan en ny modell får användas i AI-forskning. Samtidigt lämnar säkerhetsforskare AI-bolagen, bland dem Neel Nanda från Google och Mårten Wiman från Lovable.
+    en: According to the Financial Times, Anthropic judges that recursive self-improvement could become technically possible by mid-2027. Critics fear that AI would then improve faster than researchers can review it. Dario Amodei wants a 14-day wait before a new model may be used in AI research. Meanwhile safety researchers are leaving the AI companies, among them Neel Nanda from Google and Mårten Wiman from Lovable.
 
 - id: svd-2026-agenter-tros
   title: AI-agenter tros kunna lura kontrollmekanismer
