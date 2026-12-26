@@ -6310,6 +6310,22 @@
     sv: 'Investeringarna i AI och datacenter, närmare 1 100 miljarder dollar från fem hyperscalers under 2027, och oron på börsen tas upp. Författarens poänger: Intäkterna måste bli tiotals gånger högre, men företagen ser marginell produktivitetsökning. Exponentiell förbättring blir en s-kurva, begränsad av automationens ironier, fysiska hinder och ”workslop”. AI kan inte ta ansvar eftersom den inte har ett eget problem. Ju förr bubblan spricker, desto bättre.'
     en: 'Investment in AI and data centres, nearly $1,100 billion from five hyperscalers in 2027, and the jitters on the stock market are discussed. The writer''s points: Revenue must grow tens of times, yet companies see marginal productivity gains. Exponential improvement becomes an S-curve, limited by the ironies of automation, physical obstacles and "workslop". AI cannot take responsibility because it has no problem of its own. The sooner the bubble bursts, the better.'
 
+- id: aftonbladet-2026-youtube
+  title: Aftonbladet på Youtube om demonstrationen mot AI
+  publication: aftonbladet
+  date: 2026-12
+  type: broadcast
+  url: https://www.youtube.com/shorts/NNy_rYXr50s
+  authors: []
+
+- id: fof-2026-instagram
+  title: Forskning & Framsteg på Instagram om demonstrationen mot AI
+  publication: fof
+  date: 2026-12
+  type: broadcast
+  url: https://www.instagram.com/p/Dgjllhiv70f/
+  authors: []
+
 - id: cervenka-2026-aftonbladet
   title: Nästa gång kan AI utse regeringen
   authors:
@@ -7051,6 +7067,20 @@
   section: Inrikes
   url: https://www.etc.se/inrikes/vaerldsledarna-varnar-foer-katastrof-ai-ministern-vill-luckra-upp-reglerna
 
+- id: suhonen-2026-aftonbladet
+  title: AI-bolagen spelar rysk roulett med vår framtid
+  authors:
+  - Daniel Suhonen
+  publication: aftonbladet
+  date: 2026-12-21
+  type: editorial
+  access: open
+  section: Ledare
+  url: https://www.aftonbladet.se/ledare/a/dJmBoq/ai-bolagen-spelar-rysk-roulett-med-var-framtid
+  summary:
+    sv: 'En ledarskribent frågar en AI-kunnig bekant hur stor risken är för allvarlig samhällsskada under 2027. Skribentens poänger: Risken att el, vatten, betalningar eller mataffärer slås ut är över 50 procent om utvecklingen inte bromsas inom sex månader. Marknadslogiken hindrar de som vet mest från att bromsa, så AI behöver ett globalt nödstopp, kanske nationalisering, och ett internationellt organ som IAEA. Regeringen är blåögt naiv inför datacenter som slukar elen.'
+    en: 'An editorial writer asks a knowledgeable acquaintance how great the risk of serious harm to society is in 2027. The writer''s points: The risk of power, water, payments or grocery stores being knocked out is above 50 percent unless development is slowed within six months. Market logic keeps those who know most from braking, so AI needs a global emergency stop, perhaps nationalisation, and an international body like the IAEA. The government is naively starry-eyed about data centres that devour the electricity.'
+
 - id: haggstrom-2026-ny-teknik
   title: Kristersson ser ai-guldet – men inte asteroiden som är på väg
   authors:
@@ -7211,4 +7241,7 @@
   access: paywall
   section: Nyheter
   url: https://kvartal.se/nyheter/artiklar/greiders-kritik-mot-c-ledaren-om-ai/cG9zdDozMDAxMjk
+  summary:
+    sv: Dala-Demokratens chefredaktör Göran Greider säger i TV4:s nyhetspanel att AI-utvecklingen förmodligen leder till ”någon riktig jävla katastrof”, och instämmer där med Alexander Stubb. Han kritiserar näringsminister Elisabeth Thand Ringqvist (C), som ansvarar för frågan, för att inte ha sagt något vettigt om AI:s risker. Han tar upp möjligheten att AI utvecklar ett eget medvetande och en framtida superintelligens, en ”maskingud”.
+    en: Göran Greider, editor-in-chief of Dala-Demokraten, says on TV4's news panel that AI development will probably end in ”some real bloody catastrophe”, agreeing there with Alexander Stubb. He criticises Minister for Enterprise Elisabeth Thand Ringqvist (C), who is responsible for the issue, for not having said anything sensible about AI's risks. He raises the possibility of AI developing a consciousness of its own and a future superintelligence, a ”machine god”.
   authors: []
