@@ -6227,17 +6227,6 @@
     sv: 'Anthropics varning i börsprospektet att försäkringsbranschen kanske inte kan täcka skadorna av ”en katastrofal AI-relaterad incident” är utgångspunkten. Författarens poänger: Försäkringar kräver kända risker, och AI:s risker går inte att kvantifiera. Det är knappast betryggande för aktieägarna, och branschen måste bära sina egna kostnader. Försäkringsbranschens erfarenhet av cyberangrepp kan visa vägen. Annars riskerar politiken att reglera AI sönder.'
     en: 'Anthropic''s warning in its prospectus that the insurance industry may not be able to cover the damage from "a catastrophic AI-related incident" is the starting point. The writer''s points: Insurance requires known risks, and AI''s risks cannot be quantified. This is hardly reassuring for shareholders, and the industry must bear its own costs. Insurers'' experience with cyberattacks may show the way. Otherwise politics risks regulating AI to death.'
 
-- id: strom-2026-sydsvenskan
-  title: 'OPINION: AI har tagit över – vi kommer att dö av tristess'
-  authors:
-  - Pernilla Ström
-  publication: sydsvenskan
-  date: 2026-11-20
-  type: column
-  access: paywall
-  section: Opinion / Kolumnen
-  url: https://www.sydsvenskan.se/opinion/kolumnen/ai-har-tagit-over-vi-kommer-att-do-av-tristess/
-
 - id: nordh-2026-aftonbladet
   title: '(+) Minnesprofilens AI-larm: ”Skrämmande”'
   authors:
