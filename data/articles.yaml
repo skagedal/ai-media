@@ -3042,8 +3042,11 @@
   publication: axess
   date: 2024-11-03
   type: essay
-  access: paywall
+  access: open
   url: https://www.axess.se/recensioner/pli-pa-maskinerna/
+  summary:
+    sv: Göran Frankel recenserar Nick Bostroms Deep Utopia, som på 500 sidor frågar vad som återstår när alla problem är lösta och maskinerna gör allt bättre än vi. Bostrom tror att livet i Utopia ändå kan ha mening. Frankel finner boken bitvis tråkig och blodlös, solipsistisk och med en intellektualiserad människosyn, och ifrågasätter hur vi ska samexistera med maskiner vi inte förstår.
+    en: Göran Frankel reviews Nick Bostrom's Deep Utopia, which asks over 500 pages what remains when every problem is solved and machines do everything better than us. Bostrom believes life in Utopia can still have meaning. Frankel finds the book partly dull and bloodless, solipsistic and with an intellectualised view of humans, and asks how we are to coexist with machines we do not understand.
 
 - id: gullstrom-2024-dagens-ps
   title: 'Svenska forskaren larmar: AI måste regleras nu'
