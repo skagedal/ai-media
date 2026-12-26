@@ -7153,20 +7153,6 @@
   url: https://www.breakit.se/artikel/48373/anthropic-sjalvforbattrande-ai-kan-vara-har-i-sommar
   authors: []
 
-- id: paananen-2026-dn
-  title: Ta kontroll över AI-utvecklingen innan det är för sent
-  authors:
-  - Sebastian Paananen
-  publication: dn
-  date: 2026-12-23
-  type: letter
-  access: paywall
-  section: Insändare
-  url: https://www.dn.se/insandare/ta-kontroll-over-ai-utvecklingen-innan-det-ar-for-sent/
-  summary:
-    sv: 'AI-kopior av människors röst och ansikte, i bedrägerier och falska bilder, tas upp. Författarens poänger: Svensk lag skyddar bara mot sådan användning i reklam. Danmarks förslag om en lagstadgad rätt till den egna kroppen, rösten och ansiktsdragen visar vägen. Sverige bör införa ett liknande skydd, kräva märkning av AI-skapat material och driva frågan inom EU.'
-    en: 'AI copies of people''s voices and faces, used in fraud and fake images, are taken up. The writer''s points: Swedish law protects only against such use in advertising. Denmark''s proposal for a statutory right to one''s own body, voice and facial features shows the way. Sweden should introduce similar protection, require labelling of AI-generated material and push the issue in the EU.'
-
 - id: svd-2026-agenter-tros
   title: AI-agenter tros kunna lura kontrollmekanismer
   publication: svd
