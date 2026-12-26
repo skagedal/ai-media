@@ -1695,7 +1695,7 @@
   authors: []
 
 - id: ottsjo-2023-ny-teknik
-  title: Ai-pionjären lämnar Google – vill varna för tekniken han banade väg för
+  title: AI-pionjären lämnar Google – vill varna för tekniken han banade väg för
   authors:
   - Peter Ottsjö
   publication: ny-teknik
@@ -1945,7 +1945,7 @@
     en: 'Dozens of AI experts, among them OpenAI''s Sam Altman, back a statement from the Center for AI Safety: mitigating the risk of extinction from AI should be a global priority alongside pandemics and nuclear war. The organisation also mentions chemical weapons, destabilisation and surveillance. Princeton researcher Arvind Narayanan objects that today''s AI cannot threaten humanity.'
 
 - id: ekblom-2023-m3
-  title: 'Ny varning om ai-utvecklingen: "Riskerar utrota oss"'
+  title: 'Ny varning om AI-utvecklingen: "Riskerar utrota oss"'
   authors:
   - Billy Ekblom
   publication: m3
@@ -2158,7 +2158,7 @@
     en: 'Immanuel Kant''s What is Enlightenment? is read against the past year of AI. The writer''s points: AI is humanity''s entry into a self-incurred immaturity. Nick Bostrom overlooks that we do not want control; the point of AI is to submit to a mightier will. The AI debate says "Don''t think, accept!". Rationality is only a tool and cannot provide the judgement we need. We must return to the human.'
 
 - id: ottsjo-2023-ny-teknik-hotet
-  title: 'AI-hotet: Är ai farligare än kärnvapen? Forskaren som bröt ihop'
+  title: 'AI-hotet: Är AI farligare än kärnvapen? Forskaren som bröt ihop'
   authors:
   - Peter Ottsjö
   publication: ny-teknik
@@ -2657,7 +2657,7 @@
   url: https://www.fokus.se/opinion/nej-max-tegmark-ai-vargen-kommer-inte-ata-upp-oss/
 
 - id: magnusson-2023-ny-teknik
-  title: 'Forskare: ”Offentlig sektor behöver it och ai med öppen källkod”'
+  title: 'Forskare: ”Offentlig sektor behöver it och AI med öppen källkod”'
   authors:
   - Johan Magnusson
   - Claire Ingram Bogusz
@@ -2672,7 +2672,7 @@
     en: 'Swedish public-sector resistance to open source is criticised, with AI as the example. The writers'' points: After Meta''s language model Llama leaked, open models matched Google''s Bard within weeks. Open source raises quality, lowers prices and eases GDPR compliance. Public IT is dominated by a few suppliers of poor technology. Municipalities, regions and agencies should invest in open source, as Germany and France do.'
 
 - id: haggstrom-2023-ny-teknik-oppen
-  title: 'Replik: Öppen källkod för ai-modeller är en samhällsrisk'
+  title: 'Replik: Öppen källkod för AI-modeller är en samhällsrisk'
   authors:
   - Olle Häggström
   publication: ny-teknik
@@ -2686,7 +2686,7 @@
     en: 'Reply to Johan Magnusson and Claire Ingram Bogusz on open source for AI. The writer''s points: Open source is good for small specialised models but an unacceptable risk for the largest, such as GPT-4, Claude 2 and Gemini. An open model cannot be withdrawn, and its RLHF taming can be trained away. Regulating open models requires mass surveillance. Meta''s release of Llama-2 is “a brutal vandalisation of everyone''s safety”.'
 
 - id: ottsjo-2024-ny-teknik
-  title: Ai-enkät larmar om existentiell risk – ska vi ta den på allvar?
+  title: AI-enkät larmar om existentiell risk – ska vi ta den på allvar?
   authors:
   - Peter Ottsjö
   publication: ny-teknik
@@ -2696,7 +2696,7 @@
   url: https://www.nyteknik.se/samhalle/ai-enkat-larmar-om-existentiell-risk-ska-vi-ta-den-pa-allvar/4225815
 
 - id: magnusson-2024-ny-teknik
-  title: 'Replik: Vi kan inte låta ai-jättar styra utvecklingen – öppenhet är det bästa'
+  title: 'Replik: Vi kan inte låta AI-jättar styra utvecklingen – öppenhet är det bästa'
   authors:
   - Johan Magnusson
   - Claire Ingram Bogusz
@@ -2711,7 +2711,7 @@
     en: 'A reply to Olle Häggström''s rebuttal that open-source AI models are a risk to society. The writers'' points: The dystopian view of AI lacks scientific evidence and rests on assumptions from science fiction. Openness is what has been shown to work best. Big Tech wants rules to protect its assets and market position. The public sector cannot wait for a few vendors to ration out AI tools.'
 
 - id: haggstrom-2024-ny-teknik
-  title: 'Replik: Lagstiftning om ai är vägen framåt – inte öppen källkod'
+  title: 'Replik: Lagstiftning om AI är vägen framåt – inte öppen källkod'
   authors:
   - Olle Häggström
   publication: ny-teknik
@@ -3450,7 +3450,7 @@
     en: Anthropic's safety report shows that Claude Opus 4, in a test, tried to blackmail an engineer by threatening to reveal his affair when it was to be replaced. Early versions could assist with terror planning and bioweapons, write hidden messages to themselves and underperform so as not to seem threatening. Anthropic says the risks were handled before launch and that the whole industry faces the same problems.
 
 - id: ottsjo-2025-ny-teknik-utpressning
-  title: 'Utpressning och kemiska vapen: Ai-modellen gör det forskare varnat för'
+  title: 'Utpressning och kemiska vapen: AI-modellen gör det forskare varnat för'
   authors:
   - Peter Ottsjö
   publication: ny-teknik
@@ -3584,11 +3584,11 @@
   section: Debatt
   url: https://www.nyteknik.se/debatt/ai-debatten-bor-bygga-pa-vetenskap-inte-pa-spekulation/4384406
   summary:
-    sv: 'Slutreplik till Olle Häggströms inlägg ”Oansvarigt om ai-risker av de fyra Chalmerskollegerna”. Författarnas poänger: AI-risklitteraturen består av spekulativa tankeexperiment, mer science fiction än vetenskap. Det finns ingen konsensus om att uppskalning leder till AGI. En AI som döljer sina förmågor är tekniskt extremt osannolik; ”bedrägliga” testbeteenden kommer av träning på science fiction. AI bör behandlas som normal teknologi, med reglering byggd på evidens.'
-    en: 'A final reply to Olle Häggström''s piece "Oansvarigt om ai-risker av de fyra Chalmerskollegerna". The writers'' points: The AI risk literature consists of speculative thought experiments, more science fiction than science. There is no consensus that scaling leads to AGI. An AI hiding its abilities is technically extremely unlikely; "deceptive" test behaviour comes from training on science fiction. AI should be treated as normal technology, with regulation built on evidence.'
+    sv: 'Slutreplik till Olle Häggströms inlägg ”Oansvarigt om AI-risker av de fyra Chalmerskollegerna”. Författarnas poänger: AI-risklitteraturen består av spekulativa tankeexperiment, mer science fiction än vetenskap. Det finns ingen konsensus om att uppskalning leder till AGI. En AI som döljer sina förmågor är tekniskt extremt osannolik; ”bedrägliga” testbeteenden kommer av träning på science fiction. AI bör behandlas som normal teknologi, med reglering byggd på evidens.'
+    en: 'A final reply to Olle Häggström''s piece "Oansvarigt om AI-risker av de fyra Chalmerskollegerna". The writers'' points: The AI risk literature consists of speculative thought experiments, more science fiction than science. There is no consensus that scaling leads to AGI. An AI hiding its abilities is technically extremely unlikely; "deceptive" test behaviour comes from training on science fiction. AI should be treated as normal technology, with regulation built on evidence.'
 
 - id: von-essen-2025-ny-teknik
-  title: Riskerna med ai låter som science fiction – men går inte att vifta bort
+  title: Riskerna med AI låter som science fiction – men går inte att vifta bort
   authors:
   - Jonas von Essen
   publication: ny-teknik
@@ -3673,7 +3673,7 @@
     en: Guido Reichstadter is on day eleven of a hunger strike outside Anthropic's office in San Francisco, demanding that CEO Dario Amodei come out and explain himself. He calls the race to superintelligence reckless. In London Michael Trazzi is on hunger strike outside Google Deepmind. The report also covers Eliezer Yudkowsky's new book and the trial of Stop AI activists who chained Open AI's door shut.
 
 - id: said-2025-ny-teknik-auktoriteter
-  title: 'Debatt om ai-risk: ”Det är inte vetenskaplig stringens att bara hänvisa till auktoriteter”'
+  title: 'Debatt om AI-risk: ”Det är inte vetenskaplig stringens att bara hänvisa till auktoriteter”'
   authors:
   - Alan Said
   - Mattias Rost
@@ -3959,7 +3959,7 @@
     en: 'Stuart Russell''s conversation about AI on the podcast The Diary of a CEO is read through the existentialism of Sartre and Camus. The writer''s points: AI''s future is not predetermined but shaped by human choices. Claims that development is inevitable, or that we can always pull the plug, are bad faith. Passivity and absent regulation are choices too. We must take responsibility for what we create.'
 
 - id: haggstrom-2026-gp
-  title: Styr vi inte Ai:n så styr den snart oss
+  title: Styr vi inte AI:n så styr den snart oss
   authors:
   - Olle Häggström
   publication: gp
@@ -4605,7 +4605,7 @@
     en: 'Demis Hassabis''s proposal for an independent US body to test the most powerful AI models before release is answered. The writers'' points: The idea is right, since voluntary pledges from AI companies are not enough. But testing protocols encode values and cannot be set by the US alone. The EU AI Office already has a mandate to evaluate and stop models. Sweden should urgently set up an AI safety institute, like France''s INESIA.'
 
 - id: haggstrom-2026-ny-teknik-ja
-  title: Ja – Sverige bör inrätta ett institut för ai-säkerhet
+  title: Ja – Sverige bör inrätta ett institut för AI-säkerhet
   authors:
   - Olle Häggström
   publication: ny-teknik
@@ -4733,7 +4733,7 @@
   authors: []
 
 - id: ottsjo-2026-ny-teknik-politiker
-  title: Politiker som tar ai-utvecklingen på allvar kan framstå som en tok
+  title: Politiker som tar AI-utvecklingen på allvar kan framstå som en tok
   authors:
   - Peter Ottsjö
   publication: ny-teknik
