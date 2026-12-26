@@ -5091,6 +5091,8 @@
 
 - id: expressen-2026-varfor-valrorelsen
   title: 'DEBATT: Varför har valrörelsen inte handlat om AI?'
+  authors:
+  - Rickard Eriksson
   publication: expressen
   date: 2026-09-15
   type: op-ed
@@ -5100,7 +5102,6 @@
   summary:
     sv: 'Valrörelsens tystnad om AI kritiseras. Författarens poänger: Socialdemokraterna och Sverigedemokraterna nämnde inte AI i sina valplattformar. Sverige blir råvarukoloni åt amerikanska techjättar, vars serverhallar och exportledningar som Aurora Line höjer elpriserna. AI slår redan hårdast mot instegsjobben. Nästa regering bör stoppa elrean, villkora nya datacenter och starta ett nationellt omställningsprogram för AI.'
     en: 'The silence about AI in the election campaign is criticised. The writer''s points: The Social Democrats and the Sweden Democrats left AI out of their platforms. Sweden is becoming a raw-material colony for US tech giants, whose server halls and export lines such as Aurora Line raise electricity prices. AI already hits entry-level jobs hardest. The next government should stop selling off electricity cheaply, set conditions on new data centres and start a national AI retraining programme.'
-  authors: []
 
 - id: jeffery-2026-svd-open
   title: Inte en börs i världen går säker
