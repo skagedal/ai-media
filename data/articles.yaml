@@ -6396,6 +6396,21 @@
     sv: 'Kyrkomötets avslag på De grönas motion om etisk AI-användning kritiseras. Författarens poänger: AI reser vår tids största etiska och existentiella frågor, om ansvar, sanning och människovärde. Svenska kyrkan saknar ett samlat teologiskt svar, till skillnad från Vatikanen med Antiqua et Nova. Kyrkan bör försvara att människovärdet inte kan beräknas, samla till samtal och bedriva folkbildning om AI.'
     en: 'The Church Assembly''s rejection of the Greens'' motion on ethical use of AI is criticised. The writer''s points: AI raises the greatest ethical and existential questions of our time, about responsibility, truth and human worth. The Church of Sweden lacks a coherent theological response, unlike the Vatican with Antiqua et Nova. The church should defend that human worth cannot be calculated, convene conversations and run public education on AI.'
 
+- id: campanello-2026-dn-techjattar
+  title: Techjättar och myndigheter varnar för AI-hot mot kryptering
+  authors:
+  - Simon Campanello
+  - Linus Larsson
+  publication: dn
+  date: 2026-12-03
+  type: news
+  access: paywall
+  section: Ekonomi
+  url: https://www.dn.se/ekonomi/techjattar-och-myndigheter-varnar-for-ai-hot-mot-kryptering/
+  summary:
+    sv: NSA och åtta techbolag, bland dem Anthropic, OpenAI och Google, uppmanar alla att snarast gå över till kvantsäker kryptering, eftersom framsteg hos ledande AI-bolag kan äventyra viss kryptering. Cloudflares vd säger att det är bråttom, och bitcoin har fallit. Säkerhetsexperten Anne-Marie Eklund Löwinder tonar ner den omedelbara faran men säger att AI hittar nya matematiska samband.
+    en: The NSA and eight tech companies, among them Anthropic, OpenAI and Google, urge everyone to move quickly to quantum-safe encryption, since advances at leading AI companies may endanger some encryption. Cloudflare's CEO says it is urgent, and bitcoin has fallen. Security expert Anne-Marie Eklund Löwinder plays down the immediate danger but says AI finds new mathematical relations.
+
 - id: axelsson-2026-aftonbladet
   title: 'Paula, 19, kämpar mot AI: ”Ingen känner till detta”'
   authors:
