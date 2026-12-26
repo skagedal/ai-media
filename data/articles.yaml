@@ -5868,17 +5868,6 @@
     en: 'The Christian Democrats'' AI policy for the coming term is presented. The writers'' points: Sweden must not stand aside while the US and China drive development, and has advantages such as strong industrial companies and fossil-free electricity. Humans must always have the final say, children must be protected, and the tech giants should build in barriers against forgeries. As a first step the government should appoint an AI general.'
   authors: []
 
-- id: obminska-2026-sydsvenskan-inga
-  title: ”AI har inga känslor och vill ingenting”
-  authors:
-  - Ania Obminska
-  publication: sydsvenskan
-  date: 2026-10-15
-  type: news
-  access: open
-  section: Skåne (Fråga forskaren)
-  url: https://www.sydsvenskan.se/skane/fraga-forskaren-kommer-ai-att-doda-oss/
-
 - id: dubhashi-2026-gp-stoppa
   title: Vi kan inte stoppa AI – men vi kan bestämma vad vi ska ha AI till
   authors:
