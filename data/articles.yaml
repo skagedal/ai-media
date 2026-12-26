@@ -3915,6 +3915,8 @@
 
 - id: sans-2026-mannen-som-forutspadde-ai
   title: Mannen som förutspådde AI
+  authors:
+  - Olle Häggström
   publication: sans
   date: '2026'
   type: essay
@@ -3923,7 +3925,6 @@
   summary:
     sv: 'Alan Turings liv, från Bletchley Park till domen för homosexualitet och döden 1954, och hans tankar om AI skildras. Författarens poänger: Turing förutsåg neurala nätverk, träning i stället för programmering och chatbotar som klarar Turingtestet. Redan 1951 väntade han sig att maskinerna tar över kontrollen. Vi är nu nära den tröskeln, och Yudkowsky och Soares visar hur allvarligt läget är om kapplöpningen inte bromsas.'
     en: 'Alan Turing''s life, from Bletchley Park to his conviction for homosexuality and death in 1954, and his thinking on AI are portrayed. The writer''s points: Turing foresaw neural networks, training instead of programming, and chatbots that pass the Turing test. As early as 1951 he expected the machines to take control. We are now close to that threshold, and Yudkowsky and Soares show how serious things are unless the race is braked.'
-  authors: []
 
 - id: wermeld-enstrom-2026-opulens
   title: AI-utvecklare räds sina egna verk
