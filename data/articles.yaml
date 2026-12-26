@@ -1689,15 +1689,6 @@
     sv: 'Uppropet om att pausa AI-utvecklingen för att undvika mänsklighetens undergång kritiseras. Författarens poänger: Att en dator som simulerar språk blir medveten är lika orimligt som att det regnar i en väderdator. Fysikens lagar och brist på information begränsar varje AGI. AI tar inte över på eget bevåg men kan missbrukas för desinformation, vilket måste regleras. Den största faran är övertro på algoritmerna, en ”superdumhet”.'
     en: 'The call to pause AI development to avoid humanity''s demise is criticised. The writer''s points: That a computer simulating language becomes conscious is as absurd as rain inside a weather model. Physical laws and lack of information limit any AGI. AI will not take over on its own but can be misused for disinformation, which must be regulated. The greatest danger is overconfidence in algorithms, a “superstupidity”.'
 
-- id: svd-2023-svd-tech
-  title: 'SvD Tech brief: ”Gudfadern av AI” lämnar Google – och varnar'
-  publication: svd
-  date: 2023-05-02
-  type: news
-  access: paywall
-  url: https://www.svd.se/a/Xbem1E/svd-tech-brief-gudfadern-av-ai-lamnar-google-och-varnar
-  authors: []
-
 - id: ottsjo-2023-ny-teknik
   title: AI-pionjären lämnar Google – vill varna för tekniken han banade väg för
   authors:
@@ -3267,15 +3258,6 @@
     sv: Yoshua Bengio och Max Tegmark varnar i CNBC-podden Beyond The Valley för att AI kan bli självständiga system som människor förlorar kontrollen över. Tegmark kallar kapplöpningen mellan USA och Kina om AGI ett ”självmordsrace”, eftersom AGI byggs snabbare än vi lär oss kontrollera den. OpenAI:s vd Sam Altman tror att AI på mänsklig nivå kommer snart men påverkar mindre än många fruktar.
     en: Yoshua Bengio and Max Tegmark warn on CNBC's Beyond The Valley podcast that AI may become autonomous systems that humans lose control over. Tegmark calls the US–China race for AGI a "suicide race", since AGI is being built faster than we learn to control it. OpenAI's CEO Sam Altman expects human-level AI soon but thinks its impact will be much smaller than many fear.
 
-- id: svd-2025-hojdarna-enas
-  title: Kan höjdarna enas om AI-reglering?
-  publication: svd
-  date: 2025-02-10
-  type: news
-  access: paywall
-  url: https://www.svd.se/a/AvBOdr/kan-hojdarna-enas-om-ai-reglering
-  authors: []
-
 - id: hultqvist-2025-dn
   title: AI leder oss mot en intelligensexplosion – och då kan allt hända
   authors:
@@ -4348,16 +4330,6 @@
   summary:
     sv: 'Superdatorn Arrhenius och AI-fabriken Mimer i Linköping, som ska förutsäga sjukdomsrisk, är utgångspunkten. Författarens poänger: Sådana förutsägelser kan försäkringsbolagen använda för att neka folk försäkring. Tekniken ersätter människor av ekonomiska skäl, som självbetjäningskassorna, och vi riskerar att tappa förmågan att knyta kontakter. Det är dags att ifrågasätta AI, och medierna och public service bör skapa debatt om vilket samhälle vi vill ha.'
     en: 'The Arrhenius supercomputer and the AI factory Mimer in Linköping, meant to predict disease risk, are the starting point. The writer''s points: Insurers can use such predictions to deny people cover. Technology replaces people for economic reasons, like self-checkouts, and we risk losing the ability to make new connections. It is time to question AI, and the media and public service should spark a debate on the society we want.'
-
-- id: jeffery-2026-svd-altman
-  title: 'Altman: AI-kostnader är en enorm fråga'
-  authors:
-  - Björn Jeffery
-  publication: svd
-  date: 2026-06-05
-  type: column
-  access: open
-  url: https://www.svd.se/a/vr3EJp/altman-ai-kostnader-ar-en-enorm-fraga
 
 - id: bolmgren-2026-expressen
   title: AI-jätten Anthropic varnar för AI utom kontroll
