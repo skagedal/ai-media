@@ -4031,6 +4031,9 @@
   access: open
   section: Ledare (gästkrönika)
   url: https://www.gp.se/ledare/gastkronika/riskerna-med-ai-utvecklingen-underskattas-grovt.5c0fd772-15d2-432c-9f2c-fcc1c4a367db
+  summary:
+    sv: I Davos medgav Demis Hassabis och Dario Amodei att utvecklingen borde bromsas, men de trycker ändå gasen i botten i sin kapplöpning, skriver Olle Häggström. Övermänsklig AI kan komma inom några år. Experiment bekräftar nu teorin om instrumentell konvergens, med tecken på självbevarelsedrift. Utan löst alignment måste utvecklingen bromsas, och det är upp till oss att sätta tryck.
+    en: In Davos Demis Hassabis and Dario Amodei granted that development should slow, yet they keep their foot down in their race, writes Olle Häggström. Superhuman AI may come within a few years. Experiments now confirm the theory of instrumental convergence, with signs of self-preservation. Without solved alignment development must be braked, and it is up to the rest of us to press for it.
 
 - id: paulsson-2026-dn
   title: 'Svar: Unga bör oroa sig mer för klimatet än AI'
