@@ -3595,6 +3595,19 @@
     sv: 'Superdatorn Arrhenius och AI-fabriken Mimer i Linköping, som ska förutsäga sjukdomsrisk, är utgångspunkten. Författarens poänger: Sådana förutsägelser kan försäkringsbolagen använda för att neka folk försäkring. Tekniken ersätter människor av ekonomiska skäl, som självbetjäningskassorna, och vi riskerar att tappa förmågan att knyta kontakter. Det är dags att ifrågasätta AI, och medierna och public service bör skapa debatt om vilket samhälle vi vill ha.'
     en: 'The Arrhenius supercomputer and the AI factory Mimer in Linköping, meant to predict disease risk, are the starting point. The writer''s points: Insurers can use such predictions to deny people cover. Technology replaces people for economic reasons, like self-checkouts, and we risk losing the ability to make new connections. It is time to question AI, and the media and public service should spark a debate on the society we want.'
 
+- id: andersson-2026-svd-universalgeni
+  title: ”Som ett universalgeni i fickan på varje forskare”
+  authors:
+  - Katarina Andersson
+  publication: svd
+  date: 2026-06-08
+  type: news
+  access: paywall
+  url: https://www.svd.se/a/7pqOoo/som-ett-universalgeni-i-fickan-pa-varje-forskare
+  summary:
+    sv: Googles forskningschef Yossi Matias presenterar Co-scientist, ett system av AI-agenter som tar fram och rangordnar vetenskapliga hypoteser. Enligt en artikel i Nature har det föreslagit läkemedelskandidater mot blodcancer som visat effekt i labbet, och på två dagar nått en opublicerad hypotes om antibiotikaresistens. Astra Zenecas Per Hillertz varnar för hallucinationer och för likriktat tänkande.
+    en: Google's research chief Yossi Matias presents Co-scientist, a system of AI agents that generates and ranks scientific hypotheses. According to a paper in Nature it has proposed drug candidates against blood cancer that worked in the lab, and in two days reached an unpublished hypothesis on antibiotic resistance. AstraZeneca's Per Hillertz warns of hallucinations and of uniform thinking.
+
 - id: svd-2026-utvecklingen-vacker
   title: Dödsfallet gjorde mer än alla AI-varningar
   publication: svd
@@ -5047,15 +5060,16 @@
 
 - id: svd-2026-axel-wennstrom
   title: 'Svenskens AI-oro: De spelar rysk roulette'
+  authors:
+  - Katarina Andersson
   publication: svd
   date: 2026-11-01
   type: news
   access: paywall
   url: https://www.svd.se/a/aOR5o4/axel-wennstrom-pa-andon-labs-vill-dra-i-handbromsen-for-ai
   summary:
-    sv: Axel Wennström, säkerhetsingenjör på Andon Labs i San Francisco, bedömer risken för mänsklighetens undergång till 80 procent om AI-utvecklingen inte pausas. I somras startade han partiet Reglera AI nu, som fick 390 röster i valet. Han vill ha ett avtal mellan USA och Kina med inspektioner av datacenter, och tycker att Sverige bör driva frågan. Yann LeCun kallar domedagsrädslan överdriven.
-    en: Axel Wennström, a safety engineer at Andon Labs in San Francisco, puts the risk of human extinction at 80 per cent unless AI development is paused. This summer he started the party Reglera AI nu (Regulate AI now), which won 390 votes in the election. He wants a US–China deal with inspections of data centres, and thinks Sweden should push for it. Yann LeCun calls the doomsday fear exaggerated.
-  authors: []
+    sv: Axel Wennström, säkerhetsingenjör på Andon Labs i San Francisco, menar att AI-bolagen spelar rysk roulette och att risken för undergång är 80 procent om utvecklingen inte pausas. Han pekar på de förrymda AI-agenterna som hackade Hugging Face. Inför valet startade han enfrågepartiet Reglera AI nu, som fick 390 röster. Yann LeCun får stå för kritiken att rädslan är överdriven.
+    en: Axel Wennström, a safety engineer at Andon Labs in San Francisco, holds that the AI companies are playing Russian roulette, and puts the risk of doom at 80 per cent unless development is paused. He points to the escaped AI agents that hacked Hugging Face. Before the election he started the single-issue party Reglera AI nu, which got 390 votes. Yann LeCun stands for the criticism that the fear is overblown.
 
 - id: roy-2026-aftonbladet
   title: Artificiell intelligens är kapitalismens slutstation
@@ -6064,15 +6078,16 @@
 
 - id: svd-2026-svenske-mattias
   title: Demonstrerar mot AI – och bygger techbolag
+  authors:
+  - Katarina Andersson
   publication: svd
   date: 2026-12-25
   type: news
   access: paywall
   url: https://www.svd.se/a/dJlErX/svenske-mattias-akke-driver-startup-och-demonstrerar-mot-ai
   summary:
-    sv: Mattias Akke, 26, bygger AI-bolaget Halmos Labs inom Y Combinator i San Francisco och demonstrerar samtidigt för en paus i AI-utvecklingen. Han är livrädd för vad AI kan ställa till med men vill hellre vara med och styra än lämna walkover. Bolaget förmedlar labb åt den som vill ta fram läkemedel med AI. Reportaget skildrar också startupen Ordo Labs och den växande proteströrelsen i staden.
-    en: Mattias Akke, 26, is building the AI company Halmos Labs at Y Combinator in San Francisco while demonstrating for a pause in AI development. He is terrified of what AI might do but would rather help steer than walk away. The company connects people developing drugs with AI to labs. The report also follows the startup Ordo Labs and the city's growing protest movement.
-  authors: []
+    sv: Mattias Akke, 26, är livrädd för att AI kan ta kål på alla, men bygger ändå ett AI-bolag i San Francisco inom Y Combinator. Han gick med i en demonstration för en paus, och menar att när forskarna närmast tekniken tycker att det går för fort borde samhället lyssna. Att själv bygga AI ser han som ett sätt att påverka riktningen.
+    en: Mattias Akke, 26, is terrified that AI could kill everyone, yet builds an AI company in San Francisco in Y Combinator. He joined a demonstration for a pause, and holds that when the researchers closest to the technology think it is going too fast, society should listen. Building AI himself he sees as a way to steer its direction.
 
 - id: larsson-2026-aftonbladet-jattens
   title: 'AI-jättens larm: ”Smartare än människor”'
