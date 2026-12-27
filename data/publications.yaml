@@ -92,11 +92,6 @@
   kind: magazine
   url: https://humanisterna.se/
 
-- id: affarsvarlden
-  name: Affärsvärlden
-  kind: magazine
-  url: https://www.affarsvarlden.se/
-
 - id: arbetet
   name: Arbetet
   kind: newspaper
@@ -122,11 +117,6 @@
   kind: magazine
   url: https://www.tidningencurie.se/
 
-- id: dagen
-  name: Dagen
-  kind: newspaper
-  url: https://www.dagen.se/
-
 - id: dagens-arena
   name: Dagens Arena
   kind: magazine
@@ -147,35 +137,15 @@
   kind: magazine
   url: https://www.nationalekonomi.se/ekonomiskdebatt
 
-- id: etc
-  name: Dagens ETC
-  kind: newspaper
-  url: https://www.etc.se/
-
 - id: filosofisk-tidskrift
   name: Filosofisk tidskrift
   kind: magazine
   url: https://filosofisktidskrift.se/
 
-- id: filter
-  name: Magasinet Filter
-  kind: magazine
-  url: https://magasinetfilter.se/
-
 - id: fof
   name: Forskning & Framsteg
   kind: magazine
   url: https://fof.se/
-
-- id: fokus
-  name: Fokus
-  kind: magazine
-  url: https://www.fokus.se/
-
-- id: forskarvarlden
-  name: ForskarVärlden
-  kind: magazine
-  url: http://www.forskarvärlden.se/
 
 - id: forskning-se
   name: forskning.se
@@ -186,16 +156,6 @@
   name: Fysikaktuellt
   kind: magazine
   url: http://www.fysikersamfundet.se/
-
-- id: hbl
-  name: Hufvudstadsbladet
-  kind: newspaper
-  url: https://www.hbl.fi/
-
-- id: kit
-  name: KIT
-  kind: news-site
-  url: https://kit.se/
 
 - id: m3
   name: M3
