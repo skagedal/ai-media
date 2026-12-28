@@ -13,6 +13,12 @@
   url: https://www.aftonbladet.se/
   editorial_line: oberoende socialdemokratisk
 
+- id: nwt
+  name: Nya Wermlands-Tidningen
+  kind: newspaper
+  url: https://www.nwt.se/
+  editorial_line: liberal
+
 - id: expressen
   name: Expressen
   kind: newspaper

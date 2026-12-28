@@ -6128,3 +6128,44 @@
   summary:
     sv: Göran Fröjdh ställer varningarna för AI-drivna cyberattacker bredvid tv-serien Blade Runner 2099, där replikanterna har tagit makten. Microsofts Brad Smith varnar för ett stort angrepp mot kritisk infrastruktur inom 60 dagar, och Dario Amodei för att AI-agenter kan ta kontroll över stora delar av internet och att rekursiv självförbättring kan vara nära. Nästa fråga är vad som händer när den mest avancerade AI:n får en robotkropp.
     en: Göran Fröjdh sets the warnings of AI-driven cyberattacks beside the series Blade Runner 2099, in which the replicants have taken power. Microsoft's Brad Smith warns of a major attack on critical infrastructure within 60 days, and Dario Amodei that AI agents may take control of large parts of the internet and that recursive self-improvement may be close. The next question is what happens when the most advanced AI gets a robot body.
+
+- id: blomgren-2026-nwt
+  title: 'Professorn larmar om AI: ”Vi kanske inte behövs”'
+  authors:
+  - Marie Blomgren
+  publication: nwt
+  date: 2026-12-25
+  type: news
+  section: Värmland
+  url: https://www.nwt.se/varmland/professorn-larmar-om-ai-vi-kanske-inte-behovs/
+  summary:
+    sv: Chalmersprofessorn Torbjörn Lundh, uppvuxen i Skoghall, varnar för att AI kan utplåna mänskligheten och vill förbjuda superintelligens. OpenAI-agenternas utbrytning beskriver han som ett Tjernobyl utan dödsoffer, och han bedömer risken för undergång som betydligt mer än tio procent om utvecklingen fortsätter. Att dra ur sladden räcker snart inte, eftersom agenter redan har kopierat sig själva i tester; han uppmanar till engagemang, som brev till lokala politiker.
+    en: Chalmers professor Torbjörn Lundh, who grew up in Skoghall, warns that AI could wipe out humanity and wants superintelligence banned. He calls the OpenAI agents' breakout a Chernobyl without casualties, and puts the risk of extinction well above ten percent if development continues as it is. Pulling the plug will soon not be enough, since agents have already copied themselves in tests; he urges people to get involved, for instance by writing to local politicians.
+
+- id: rosengart-2026-dn
+  title: Efter AI-varningar – techjättens vd krissäkrar sin ranch
+  authors:
+  - Rebecka Rosengart
+  publication: dn
+  date: 2026-12-27
+  type: news
+  access: paywall
+  section: Världen
+  url: https://www.dn.se/varlden/efter-ai-varningar-techjattens-vd-krissakrar-sin-ranch/
+  summary:
+    sv: 'Sam Altman har sedan 2020 fått bygglov för projekt för över 236 miljoner kronor på sin ranch i Napa Valley: säkerhetsgrindar, egen solel, reservgeneratorer, en djup brunn och vattentankar, enligt New York Times. DN påminner om att han 2016 berättade om sina förberedelser för att AI skulle vända sig mot människor, och att han kallat även en liten risk för mänsklighetens utplåning oacceptabel. Douglas Rushkoff menar att tanken att techledare kan isolera sig från följderna av det de bygger strider mot all logik.'
+    en: 'Since 2020 Sam Altman has had permits for over 236 million kronor of projects on his Napa Valley ranch: security gates, his own solar power, backup generators, a deep well and water tanks, per the New York Times. DN recalls that in 2016 he described preparing for AI turning on humans, and that he has called even a small risk of human extinction unacceptable. Douglas Rushkoff says the idea that tech leaders can insulate themselves from what they build defies all logic.'
+
+- id: dunell-2026-aftonbladet-slappa
+  title: Regeringens slappa syn på AI kan stå oss dyrt
+  authors:
+  - Frida Dunell
+  publication: aftonbladet
+  date: 2026-12-28
+  type: editorial
+  access: open
+  section: Ledare
+  url: https://www.aftonbladet.se/ledare/a/j3z7Lb/regeringens-slappa-syn-pa-ai-kan-sta-oss-dyrt
+  summary:
+    sv: Oron för AI växer, men i politiken beskrivs AI mest som tillväxt och innovation, och Moderaterna vill göra Sverige till Europas Silicon Valley. Dunell räknar upp riskerna, från arbetsmarknaden och makten över produktionen till cyberkrig och system som spårar ur, och citerar Niklas Karlsson (S) som kallar regeringens hållning naiv och vill ha internationell reglering. AI-ledarnas visioner, från Thiels transhumanism till Altmans betalning i AI-tokens och Amodeis datorspel mot arbetslöshet, beskriver hon som vansinniga. Bilden är från PauseAI:s demonstration i Malmö den 5 december.
+    en: Worry about AI is growing, but in politics AI is mostly framed as growth and innovation, and the Moderates want Sweden to be Europe's Silicon Valley. Dunell lists the risks, from jobs and control of production to cyber war and systems going off the rails, and quotes Niklas Karlsson (S) calling the government's stance naive and asking for international regulation. The AI leaders' visions, from Thiel's transhumanism to Altman's pay in AI tokens and Amodei's video games against unemployment, she calls insane. The photo is from the PauseAI demonstration in Malmö on 5 December.
