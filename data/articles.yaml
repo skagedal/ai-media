@@ -6156,6 +6156,20 @@
     sv: 'Sam Altman har sedan 2020 fått bygglov för projekt för över 236 miljoner kronor på sin ranch i Napa Valley: säkerhetsgrindar, egen solel, reservgeneratorer, en djup brunn och vattentankar, enligt New York Times. DN påminner om att han 2016 berättade om sina förberedelser för att AI skulle vända sig mot människor, och att han kallat även en liten risk för mänsklighetens utplåning oacceptabel. Douglas Rushkoff menar att tanken att techledare kan isolera sig från följderna av det de bygger strider mot all logik.'
     en: 'Since 2020 Sam Altman has had permits for over 236 million kronor of projects on his Napa Valley ranch: security gates, his own solar power, backup generators, a deep well and water tanks, per the New York Times. DN recalls that in 2016 he described preparing for AI turning on humans, and that he has called even a small risk of human extinction unacceptable. Douglas Rushkoff says the idea that tech leaders can insulate themselves from what they build defies all logic.'
 
+- id: klingberg-2026-svd
+  title: Trodde att det var hybris – fram till nu
+  authors:
+  - Essy Klingberg
+  publication: svd
+  date: 2026-12-27
+  type: column
+  access: paywall
+  section: Kultur
+  url: https://www.svd.se/a/Lo1QJJ/trodde-att-det-var-hybris-fram-till-nu
+  summary:
+    sv: Klingberg har avfärdat AI-ångesten som hybris, att tro att just vi får se mänsklighetens slut, men tar nu tillbaka det. Hon går igenom Alexander Stubbs varning vid G20 om en AI-katastrof inom sex månader, Bill Gates turbulenta period, AI 2027 och Jonas von Essens resonemang om hur en AI kan använda samhällets system för egna syften. Invändningen att kunskap inte är inflytande vacklar när Expressen visar att riksdagsledamöter låter AI skriva motioner. Hennes nyårslöfte är att sluta raljera över folk med AI-oro.
+    en: Klingberg has dismissed AI anxiety as hubris, the belief that we of all people will see humanity's end, but now takes it back. She goes through Alexander Stubb's warning at the G20 of an AI catastrophe within six months, Bill Gates's turbulent period, AI 2027 and Jonas von Essen's argument for how an AI could use society's systems for its own ends. Her objection that knowledge is not influence wavers when Expressen shows MPs letting AI write their motions. Her New Year's resolution is to stop mocking people worried about AI.
+
 - id: dunell-2026-aftonbladet-slappa
   title: Regeringens slappa syn på AI kan stå oss dyrt
   authors:
