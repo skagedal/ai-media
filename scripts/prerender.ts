@@ -10,12 +10,15 @@ const dist = join(import.meta.dirname, "..", "dist");
 const ssr = join(import.meta.dirname, "..", "dist-ssr", "entry-server.js");
 const site = "https://ai-media.skagedal.tech";
 const paths: Record<Lang, string> = { en: "/", sv: "/sv/" };
+// Where the site is served from; not the root for a pull request's preview.
+const base = process.env.BASE_PATH ?? "/";
+const preview = base !== "/";
 
 // English is at the root. A first visit from a browser that prefers Swedish
 // goes to /sv/; a choice made in the language links is remembered either way.
 const redirects: Record<Lang, string> = {
-  en: `<script>try{var l=localStorage.getItem("lang");if(l==="sv"||(!l&&/^sv\\b/i.test(navigator.language)))location.replace("/sv/"+location.search)}catch(e){}</script>`,
-  sv: `<script>try{if(localStorage.getItem("lang")==="en")location.replace("/"+location.search)}catch(e){}</script>`,
+  en: `<script>try{var l=localStorage.getItem("lang");if(l==="sv"||(!l&&/^sv\\b/i.test(navigator.language)))location.replace("${base}sv/"+location.search)}catch(e){}</script>`,
+  sv: `<script>try{if(localStorage.getItem("lang")==="en")location.replace("${base}"+location.search)}catch(e){}</script>`,
 };
 
 const escape = (s: string) => s.replace(/&/g, "&amp;").replace(/"/g, "&quot;").replace(/</g, "&lt;");
@@ -32,6 +35,7 @@ for (const lang of ["en", "sv"] as Lang[]) {
     .replaceAll("%title%", escape(title))
     .replaceAll("%description%", escape(description))
     .replaceAll("%url%", site + paths[lang])
+    .replace("<!--robots-->", preview ? '<meta name="robots" content="noindex" />' : "")
     .replace("<!--lang-redirect-->", redirects[lang])
     .replace("<!--app-html-->", html);
   const dir = join(dist, paths[lang]);
