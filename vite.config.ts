@@ -14,5 +14,7 @@ function yamlData(): Plugin {
 }
 
 export default defineConfig({
+  // A pull request's preview is served from /pr/<number>/.
+  base: process.env.BASE_PATH ?? "/",
   plugins: [react(), yamlData()],
 });

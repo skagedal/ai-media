@@ -1,0 +1,106 @@
+name: Deploy
+
+# Publishes main, with the preview of each open pull request under
+# /pr/<number>/. It runs from main, also after a pull request's build, and only
+# copies the files that build left: nothing from a pull request is run here.
+on:
+  push:
+    branches: ["main"]
+  workflow_run:
+    workflows: ["Site"]
+    types: [completed]
+  workflow_dispatch: {}
+
+permissions:
+  contents: read
+
+concurrency:
+  group: pages
+  cancel-in-progress: false
+
+jobs:
+  assemble:
+    name: Assemble
+    if: ${{ github.event_name != 'workflow_run' || github.event.workflow_run.conclusion == 'success' }}
+    runs-on: ubuntu-latest
+    permissions:
+      contents: read
+      actions: read
+      pull-requests: read
+    outputs:
+      previews: ${{ steps.previews.outputs.numbers }}
+    steps:
+      - name: Check out main
+        uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+        with:
+          ref: main
+      - name: Set up pnpm
+        uses: pnpm/action-setup@73e46992e05b19abd31f2f3c20e0e7370d762115 # v6.1.1
+      - name: Set up Node.js
+        uses: actions/setup-node@8fccf151e3ba8038c300f83b40c8fd1e94f9c5ce # v7.2.0
+        with:
+          node-version: "26"
+      - name: Install dependencies
+        run: pnpm install --frozen-lockfile
+      - name: Build
+        run: pnpm build
+      - name: Add the previews
+        id: previews
+        env:
+          GH_TOKEN: ${{ github.token }}
+          GH_REPO: ${{ github.repository }}
+        run: |
+          numbers=""
+          while read -r number sha; do
+            run=$(gh api "repos/$GH_REPO/actions/workflows/site.yml/runs?event=pull_request&status=success&head_sha=$sha" --jq '.workflow_runs[0].id // empty')
+            if [ -n "$run" ] && gh run download "$run" --name preview --dir "dist/pr/$number"; then
+              numbers="$numbers $number"
+            else
+              echo "No build of #$number at $sha to preview"
+              rm -rf "dist/pr/$number"
+            fi
+          done < <(gh pr list --state open --limit 100 --json number,headRefOid,isCrossRepository \
+            --jq '.[] | select(.isCrossRepository | not) | "\(.number) \(.headRefOid)"')
+          echo "numbers=$numbers" >> "$GITHUB_OUTPUT"
+      - name: Upload the site
+        uses: actions/upload-pages-artifact@184611a949513b20f61dfa428290541c8711cfdf # v5.0.1
+        with:
+          path: dist
+
+  deploy:
+    name: Deploy
+    needs: assemble
+    runs-on: ubuntu-latest
+    permissions:
+      pages: write
+      id-token: write
+    environment:
+      name: github-pages
+      url: ${{ steps.deployment.outputs.page_url }}
+    steps:
+      - name: Deploy to GitHub Pages
+        id: deployment
+        uses: actions/deploy-pages@368f82528645a54fb793d4d04e342629a3f51346 # v5.0.1
+
+  link:
+    name: Link the previews
+    needs: [assemble, deploy]
+    if: ${{ needs.assemble.outputs.previews != '' }}
+    runs-on: ubuntu-latest
+    permissions:
+      pull-requests: write
+    steps:
+      - name: Add the link to each description that lacks it
+        env:
+          GH_TOKEN: ${{ github.token }}
+          GH_REPO: ${{ github.repository }}
+          NUMBERS: ${{ needs.assemble.outputs.previews }}
+        run: |
+          for number in $NUMBERS; do
+            url="https://ai-media.skagedal.tech/pr/$number/"
+            body=$(gh api "repos/$GH_REPO/pulls/$number" --jq '.body // ""')
+            case "$body" in
+              *"$url"*) ;;
+              *) printf 'Preview: %s\n\n%s' "$url" "$body" | gh api -X PATCH "repos/$GH_REPO/pulls/$number" -F body=@- --silent ;;
+            esac
+          done

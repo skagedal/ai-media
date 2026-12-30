@@ -33,4 +33,8 @@ pnpm build    # the site as it is deployed, in dist/
 pnpm preview  # serve dist/
 ```
 
-Every push to `main` builds the site and deploys it to GitHub Pages.
+Every push to `main` builds the site and deploys it to GitHub Pages. A pull
+request from a branch in this repository gets a preview at
+`https://ai-media.skagedal.tech/pr/<number>/`, linked from its description.
+Pages holds one site, so each deploy publishes `main` together with the
+previews of all open pull requests; a closed one's is gone at the next deploy.

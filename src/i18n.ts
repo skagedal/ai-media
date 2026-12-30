@@ -1,6 +1,6 @@
 import type { Lang } from "./data";
 
-export const paths: Record<Lang, string> = { en: "/", sv: "/sv/" };
+export const paths: Record<Lang, string> = { en: import.meta.env.BASE_URL, sv: `${import.meta.env.BASE_URL}sv/` };
 export const locales: Record<Lang, string> = { en: "en-GB", sv: "sv-SE" };
 
 /** Plain text, a paragraph break ("\n"), or a link to the contact page or the repository. */

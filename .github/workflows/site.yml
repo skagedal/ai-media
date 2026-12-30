@@ -1,8 +1,6 @@
 name: Site
 
 on:
-  push:
-    branches: ["main"]
   pull_request: {}
 
 permissions:
@@ -26,27 +24,10 @@ jobs:
         run: pnpm install --frozen-lockfile
       - name: Build
         run: pnpm build
-      - name: Upload the site
-        if: ${{ github.event_name == 'push' }}
-        uses: actions/upload-pages-artifact@184611a949513b20f61dfa428290541c8711cfdf # v5.0.1
+        env:
+          BASE_PATH: /pr/${{ github.event.pull_request.number }}/
+      - name: Keep the build, for deploy.yml to publish as a preview
+        uses: actions/upload-artifact@cf430e030ddbb5b0abf93d22962f4752f3646cd9 # v7.0.2
         with:
+          name: preview
           path: dist
-
-  deploy:
-    name: Deploy
-    needs: build
-    if: ${{ github.event_name == 'push' && github.ref == 'refs/heads/main' }}
-    runs-on: ubuntu-latest
-    permissions:
-      pages: write
-      id-token: write
-    environment:
-      name: github-pages
-      url: ${{ steps.deployment.outputs.page_url }}
-    concurrency:
-      group: pages
-      cancel-in-progress: false
-    steps:
-      - name: Deploy to GitHub Pages
-        id: deployment
-        uses: actions/deploy-pages@368f82528645a54fb793d4d04e342629a3f51346 # v5.0.1
