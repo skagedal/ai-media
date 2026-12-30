@@ -52,7 +52,7 @@ jobs:
         run: |
           numbers=""
           while read -r number sha; do
-            run=$(gh api "repos/$GH_REPO/actions/workflows/site.yml/runs?event=pull_request&status=success&head_sha=$sha" --jq '.workflow_runs[0].id // empty')
+            run=$(gh api "repos/$GH_REPO/actions/workflows/site.yml/runs?event=pull_request&status=success&head_sha=$sha" --jq '.workflow_runs[0].id // empty' || true)
             if [ -n "$run" ] && gh run download "$run" --name preview --dir "dist/pr/$number"; then
               numbers="$numbers $number"
             else
@@ -90,7 +90,7 @@ jobs:
     permissions:
       pull-requests: write
     steps:
-      - name: Add the link to each description that lacks it
+      - name: Comment with the link on each pull request that lacks it
         env:
           GH_TOKEN: ${{ github.token }}
           GH_REPO: ${{ github.repository }}
@@ -98,9 +98,9 @@ jobs:
         run: |
           for number in $NUMBERS; do
             url="https://ai-media.skagedal.tech/pr/$number/"
-            body=$(gh api "repos/$GH_REPO/pulls/$number" --jq '.body // ""')
-            case "$body" in
+            comments=$(gh api --paginate "repos/$GH_REPO/issues/$number/comments" --jq '.[] | select(.user.login == "github-actions[bot]") | .body')
+            case "$comments" in
               *"$url"*) ;;
-              *) printf 'Preview: %s\n\n%s' "$url" "$body" | gh api -X PATCH "repos/$GH_REPO/pulls/$number" -F body=@- --silent ;;
+              *) gh api "repos/$GH_REPO/issues/$number/comments" -f body="Preview: $url" --silent ;;
             esac
           done
