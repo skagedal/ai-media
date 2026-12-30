@@ -1,5 +1,5 @@
 import { Fragment, useEffect, useMemo, useRef, useState } from "react";
-import { articles, opinionTypes, publicationById, type Article, type Lang } from "./data";
+import { articles, opinionTypes, publicationById, tagTitle, type Article, type Lang } from "./data";
 import { formatDate, formatDay, formatMonth, paths, t, type AboutPart, type Strings } from "./i18n";
 
 type Genre = "opinion" | "news";
@@ -9,8 +9,8 @@ const genreOf = (a: Article): Genre => (opinionTypes.has(a.type) ? "opinion" : "
 const yearOf = (a: Article) => a.date.slice(0, 4);
 const monthOf = (a: Article) => a.date.slice(0, 7);
 
-type Filters = { q: string; genres: Genre[]; years: string[]; pubs: string[]; authors: string[] };
-const noFilters: Filters = { q: "", genres: [], years: [], pubs: [], authors: [] };
+type Filters = { q: string; genres: Genre[]; years: string[]; pubs: string[]; authors: string[]; tags: string[]; people: string[] };
+const noFilters: Filters = { q: "", genres: [], years: [], pubs: [], authors: [], tags: [], people: [] };
 
 const links = { contact: "https://skagedal.tech/contact", repo: "https://github.com/skagedal/ai-media" };
 
@@ -31,6 +31,8 @@ function readParams(): Filters {
     years: p.getAll("year"),
     pubs: p.getAll("pub"),
     authors: p.getAll("author"),
+    tags: p.getAll("tag"),
+    people: p.getAll("person"),
   };
 }
 
@@ -41,6 +43,8 @@ function writeParams(f: Filters) {
   for (const y of f.years) p.append("year", y);
   for (const id of f.pubs) p.append("pub", id);
   for (const name of f.authors) p.append("author", name);
+  for (const id of f.tags) p.append("tag", id);
+  for (const name of f.people) p.append("person", name);
   const search = p.toString();
   window.history.replaceState(null, "", search ? `?${search}` : window.location.pathname);
 }
@@ -158,7 +162,34 @@ function Logo({ id, name }: { id: string; name: string }) {
   );
 }
 
-function Entry({ a, lang, compact, words }: { a: Article; lang: Lang; compact: boolean; words: string[] }) {
+/** Labels or people as pills; pressing one turns its filter on or off. */
+function Pills({ kind, title, items, selected, onToggle, s }: { kind: "tag" | "person"; title: string; items: { id: string; label: string }[]; selected: string[]; onToggle: (id: string) => void; s: Strings }) {
+  if (items.length === 0) return null;
+  return (
+    <ul className="pills" aria-label={title}>
+      {items.map(({ id, label }) => (
+        <li key={id}>
+          <button type="button" className={`pill ${kind}`} aria-pressed={selected.includes(id)} title={s.filterBy(label)} onClick={() => onToggle(id)}>
+            {label}
+          </button>
+        </li>
+      ))}
+    </ul>
+  );
+}
+
+type EntryProps = {
+  a: Article;
+  lang: Lang;
+  compact: boolean;
+  words: string[];
+  tags: string[];
+  people: string[];
+  onTag: (id: string) => void;
+  onPerson: (name: string) => void;
+};
+
+function Entry({ a, lang, compact, words, tags, people, onTag, onPerson }: EntryProps) {
   const s = t(lang);
   const pub = publicationById.get(a.publication);
   const title = highlight(a.title, words);
@@ -192,6 +223,12 @@ function Entry({ a, lang, compact, words }: { a: Article; lang: Lang; compact: b
             <span className="summary-label">{s.summaryLabel}</span>{" "}
             {highlight(a.summary[lang], words)}
           </p>
+        )}
+        {(a.tags?.length || a.people?.length) && (
+          <div className="pill-row">
+            <Pills kind="tag" title={s.tags} items={(a.tags ?? []).map((id) => ({ id, label: tagTitle(id, lang) }))} selected={tags} onToggle={onTag} s={s} />
+            <Pills kind="person" title={s.people} items={(a.people ?? []).map((name) => ({ id: name, label: name }))} selected={people} onToggle={onPerson} s={s} />
+          </div>
         )}
       </div>
     </article>
@@ -244,21 +281,25 @@ export function App({ lang }: { lang: Lang }) {
   }, [f, loaded]);
 
   // Each facet counts what the filters above it leave.
-  const { genreItems, yearItems, pubItems, authorItems, shown } = useMemo(() => {
+  const { genreItems, yearItems, tagItems, personItems, pubItems, authorItems, shown } = useMemo(() => {
     const byQuery = articles.filter((a) => matches(a, f.q.trim(), lang));
     const genreItems = genres.map((g) => ({ id: g, label: g === "opinion" ? s.opinion : s.news, n: byQuery.filter((a) => genreOf(a) === g).length }));
     const byGenre = f.genres.length ? byQuery.filter((a) => f.genres.includes(genreOf(a))) : byQuery;
     const yearItems = tally(byGenre, (a) => [yearOf(a)], (y) => y, f.years).sort((x, y) => y.id.localeCompare(x.id));
     const byYear = f.years.length ? byGenre.filter((a) => f.years.includes(yearOf(a))) : byGenre;
-    const pubItems = tally(byYear, (a) => [a.publication], (id) => publicationById.get(id)?.name ?? id, f.pubs);
-    const byPub = f.pubs.length ? byYear.filter((a) => f.pubs.includes(a.publication)) : byYear;
+    const tagItems = tally(byYear, (a) => a.tags ?? [], (id) => tagTitle(id, lang), f.tags);
+    const byTag = f.tags.length ? byYear.filter((a) => a.tags?.some((id) => f.tags.includes(id))) : byYear;
+    const personItems = tally(byTag, (a) => a.people ?? [], (name) => name, f.people);
+    const byPerson = f.people.length ? byTag.filter((a) => a.people?.some((name) => f.people.includes(name))) : byTag;
+    const pubItems = tally(byPerson, (a) => [a.publication], (id) => publicationById.get(id)?.name ?? id, f.pubs);
+    const byPub = f.pubs.length ? byPerson.filter((a) => f.pubs.includes(a.publication)) : byPerson;
     const authorItems = tally(byPub, (a) => a.authors, (name) => name, f.authors);
     const shown = f.authors.length ? byPub.filter((a) => a.authors.some((name) => f.authors.includes(name))) : byPub;
-    return { genreItems, yearItems, pubItems, authorItems, shown };
+    return { genreItems, yearItems, tagItems, personItems, pubItems, authorItems, shown };
   }, [f, lang, s]);
 
   const words = useMemo(() => searchWords(f.q), [f.q]);
-  const active = f.genres.length + f.years.length + f.pubs.length + f.authors.length;
+  const active = f.genres.length + f.years.length + f.pubs.length + f.authors.length + f.tags.length + f.people.length;
   const filtered = f.q !== "" || active > 0;
   // Remembers the choice, and keeps the filters across the switch.
   const remember = (l: Lang) => (e: React.MouseEvent<HTMLAnchorElement>) => {
@@ -374,6 +415,8 @@ export function App({ lang }: { lang: Lang }) {
                 ))}
               </fieldset>
               <Facet title={s.year} items={yearItems} selected={f.years} onChange={(years) => set({ years })} initial={8} step={Infinity} bars s={s} />
+              <Facet title={s.tags} items={tagItems} selected={f.tags} onChange={(tags) => set({ tags })} initial={8} step={Infinity} s={s} />
+              <Facet title={s.people} items={personItems} selected={f.people} onChange={(people) => set({ people })} initial={8} step={25} s={s} />
               <Facet title={s.publications} items={pubItems} selected={f.pubs} onChange={(pubs) => set({ pubs })} initial={8} step={Infinity} s={s} />
               <Facet title={s.authors} items={authorItems} selected={f.authors} onChange={(authors) => set({ authors })} initial={8} step={25} s={s} />
             </div>
@@ -387,7 +430,17 @@ export function App({ lang }: { lang: Lang }) {
                 <h2 id={`m-${key}`}>{formatMonth(key, lang)}</h2>
                 <div className="list">
                   {pieces.map((a) => (
-                    <Entry key={a.id} a={a} lang={lang} compact={compact} words={words} />
+                    <Entry
+                      key={a.id}
+                      a={a}
+                      lang={lang}
+                      compact={compact}
+                      words={words}
+                      tags={f.tags}
+                      people={f.people}
+                      onTag={(id) => set({ tags: toggle(f.tags, id) })}
+                      onPerson={(name) => set({ people: toggle(f.people, name) })}
+                    />
                   ))}
                 </div>
               </section>
