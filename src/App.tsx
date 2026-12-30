@@ -153,7 +153,7 @@ function Logo({ id, name }: { id: string; name: string }) {
   return (
     <span className="logo" aria-hidden="true">
       <span className="monogram">{monogram(name)}</span>
-      {!broken && <img ref={img} src={`/logos/${id}.png`} alt="" width={40} height={40} loading="lazy" onError={() => setBroken(true)} />}
+      {!broken && <img ref={img} src={`${import.meta.env.BASE_URL}logos/${id}.png`} alt="" width={40} height={40} loading="lazy" onError={() => setBroken(true)} />}
     </span>
   );
 }
