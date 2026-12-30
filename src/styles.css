@@ -612,6 +612,28 @@ mark {
   color: var(--subtle);
 }
 
+/* A name in the byline turns its filter on or off. */
+.author {
+  padding: 0;
+  border: 0;
+  background: none;
+  font: inherit;
+  color: inherit;
+  text-align: inherit;
+  text-underline-offset: 2px;
+  cursor: pointer;
+}
+
+.author:hover {
+  color: var(--link);
+  text-decoration: underline;
+}
+
+.author[aria-pressed="true"] {
+  color: var(--link);
+  font-weight: 600;
+}
+
 .summary {
   margin: 0.5rem 0 0;
   padding-left: 0.75rem;

@@ -183,13 +183,15 @@ type EntryProps = {
   lang: Lang;
   compact: boolean;
   words: string[];
+  authors: string[];
   tags: string[];
   people: string[];
+  onAuthor: (name: string) => void;
   onTag: (id: string) => void;
   onPerson: (name: string) => void;
 };
 
-function Entry({ a, lang, compact, words, tags, people, onTag, onPerson }: EntryProps) {
+function Entry({ a, lang, compact, words, authors, tags, people, onAuthor, onTag, onPerson }: EntryProps) {
   const s = t(lang);
   const pub = publicationById.get(a.publication);
   const title = highlight(a.title, words);
@@ -215,7 +217,15 @@ function Entry({ a, lang, compact, words, tags, people, onTag, onPerson }: Entry
         </p>
         {a.authors.length > 0 && (
           <p className="authors">
-            {s.by} {a.authors.join(", ")}
+            {s.by}{" "}
+            {a.authors.map((name, i) => (
+              <Fragment key={name}>
+                {i > 0 && ", "}
+                <button type="button" className="author" aria-pressed={authors.includes(name)} title={s.filterByAuthor(name)} onClick={() => onAuthor(name)}>
+                  {name}
+                </button>
+              </Fragment>
+            ))}
           </p>
         )}
         {a.summary?.[lang] && (
@@ -436,8 +446,10 @@ export function App({ lang }: { lang: Lang }) {
                       lang={lang}
                       compact={compact}
                       words={words}
+                      authors={f.authors}
                       tags={f.tags}
                       people={f.people}
+                      onAuthor={(name) => set({ authors: toggle(f.authors, name) })}
                       onTag={(id) => set({ tags: toggle(f.tags, id) })}
                       onPerson={(name) => set({ people: toggle(f.people, name) })}
                     />
