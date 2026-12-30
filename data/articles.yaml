@@ -7949,6 +7949,27 @@
   - Gunnar Strömmer
   authors: []
 
+- id: dn-2026-odesfragorna
+  title: Ödesfrågorna för AI under 2027
+  authors:
+  - Linus Larsson
+  - Simon Campanello
+  publication: dn
+  date: 2026-12-29
+  type: news
+  access: paywall
+  section: Ekonomi
+  url: https://www.dn.se/ekonomi/odesfragorna-for-ai-under-2027/
+  summary:
+    sv: En genomgång av frågorna som väntas prägla AI under 2027. AI-förstärkta dataintrång väntas bli värre och snart ske nästan utan människor. Flera europeiska ledare varnade vid G20 för en allvarlig incident eller AI-katastrof, och Storbritanniens Andy Burnham väntas driva på för reglering, som Donald Trump lär motsätta sig. Andra frågor är jobben, OpenAI:s börsnotering, dyrare AI-tjänster och Europas digitala suveränitet.
+    en: A run-through of the questions expected to mark AI in 2027. AI-boosted data breaches are expected to get worse and soon to happen almost without humans. Several European leaders warned at the G20 of a serious incident or an AI catastrophe, and Britain's Andy Burnham is expected to push for regulation, which Donald Trump is likely to oppose. Other questions are jobs, OpenAI's listing, dearer AI services and Europe's digital sovereignty.
+  tags:
+  - openai
+  people:
+  - Andy Burnham
+  - Donald Trump
+  - Geoffrey Hinton
+
 - id: ottsjo-2026-ny-teknik-2027
   title: Vi har bara sett början – 2027 blir året då AI förändrar allt
   authors:
