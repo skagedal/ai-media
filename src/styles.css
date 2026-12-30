@@ -10,7 +10,7 @@
   --surface: oklch(0.968 0.007 247.896);
   --border: oklch(0.929 0.013 255.508);
   --link: oklch(0.546 0.245 262.881); /* blue-600 */
-  --person: oklch(0.518 0.253 323.949); /* fuchsia-700 */
+  --person: oklch(0.5 0.17 292);
   --ring: oklch(0.704 0.04 256.788);
 }
 
@@ -24,7 +24,7 @@
     --surface: oklch(0.208 0.042 265.755);
     --border: oklch(1 0 0 / 10%);
     --link: oklch(0.707 0.165 254.624); /* blue-400 */
-    --person: oklch(0.74 0.238 322.16); /* fuchsia-400 */
+    --person: oklch(0.75 0.12 292);
     --ring: oklch(0.551 0.027 264.364);
   }
 }
@@ -629,7 +629,7 @@ mark {
   color: var(--muted);
 }
 
-/* Labels in blue, people in fuchsia; a pressed one is filled. */
+/* Labels in blue, people in violet; a pressed one is filled. */
 .pill-row {
   display: flex;
   flex-wrap: wrap;
