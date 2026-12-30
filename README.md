@@ -6,12 +6,14 @@ at [ai-media.skagedal.tech](https://ai-media.skagedal.tech).
 
 ## Data
 
-[`data/articles.yaml`](data/articles.yaml) holds one entry per piece, and
+[`data/articles.yaml`](data/articles.yaml) holds one entry per piece,
 [`data/publications.yaml`](data/publications.yaml) the publications they
-appeared in. Both are exported from a private collection I keep, which also
-holds things that stay there: my notes, broadcasts and other sources, and the
-text of the pieces. Changes are made there and exported again, so a pull
-request against the data here would be overwritten; open an issue instead.
+appeared in, and [`data/tags.yaml`](data/tags.yaml) the labels. A piece's
+`people` are those it is about or mentions. All are exported from a private
+collection I keep, which also holds things that stay there: my notes,
+broadcasts and other sources, and the text of the pieces. Changes are made
+there and exported again, so a pull request against the data here would be
+overwritten; open an issue instead.
 
 The titles are as published. The summaries are written for this collection.
 The pieces themselves belong to their publishers; follow the links to read
