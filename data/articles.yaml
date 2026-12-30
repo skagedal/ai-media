@@ -7879,3 +7879,92 @@
   - Dario Amodei
   - Peter Thiel
   - Elon Musk
+
+- id: regen-2026-aftonbladet-mobil
+  title: AI ökar hotet mot din mobil 2027
+  authors:
+  - Frank Regen
+  publication: aftonbladet
+  date: 2026-12-28
+  type: news
+  access: open
+  url: https://www.aftonbladet.se/tech/a/qORlOe/rekordmanga-sakerhetsluckor-i-iphone-och-android
+  summary:
+    sv: Apple täppte till 798 säkerhetsluckor i Ios under 2026, mot 356 året före, och Google 755 i Android, enligt Wired. Förklaringen kan vara att AI låter både hackare och säkerhetsforskare hitta brister snabbare. Rik Ferguson på Rapid7 varnar för att avancerade attacker kan bli lönsamma även mot vanliga mobilanvändare, och att tillverkarna får allt mindre tid att täppa till luckorna.
+    en: Apple patched 798 security holes in iOS in 2026, against 356 the year before, and Google 755 in Android, per Wired. The explanation may be that AI lets both hackers and security researchers find flaws faster. Rik Ferguson of Rapid7 warns that advanced attacks may become profitable even against ordinary phone users, and that makers get ever less time to close the holes.
+  tags:
+  - cyberthreats
+  people:
+  - Rik Ferguson
+
+- id: kusters-2026-svd
+  title: Kommentar och svar om Europa och AI
+  authors:
+  - Anselm Küsters
+  - Carl-Vincent Reimers
+  publication: svd
+  date: 2026-12-29
+  type: op-ed
+  access: paywall
+  section: Ledare
+  url: https://www.svd.se/a/KLpVp4/kommentar-och-svar-om-europa-och-ai
+  summary:
+    sv: 'Kommentar till Carl-Vincent Reimers gästtext om Europa och AI-racet, med hans svar. Küsters poänger: Europa behöver minst två konkurrerande laboratorier, inte ett AI-Airbus. AI används allt mer för att bygga bättre AI, så regler vid lanseringen kommer för sent. ASML:s maskiner bör användas för att förhandla fram inspektioner och väntetider. Reimers poänger: Problemet är bristande skala, och marknaden bör avgöra antalet företag.'
+    en: 'A comment on Carl-Vincent Reimers''s guest piece on Europe and the AI race, with his reply. Küsters''s points: Europe needs at least two competing labs, not an AI Airbus. AI is increasingly used to build better AI, so rules at launch come too late. ASML''s machines should be used to negotiate inspections and waiting periods. Reimers''s points: The problem is lack of scale, and the market should decide the number of firms.'
+
+- id: kvartal-2026-techjattarnas-utfragning
+  title: Techjättarnas vd:ar kallas till AI-utfrågning
+  publication: kvartal
+  date: 2026-12-29
+  type: news
+  access: open
+  url: https://kvartal.se/nyheter/artiklar/techjattarnas-vdar-kallas-till-ai-utfragning/cG9zdDozMDM4MTg
+  summary:
+    sv: Elon Musk, Sam Altman, Mark Zuckerberg, Dario Amodei och Sundar Pichai ska frågas ut i USA:s representanthus den 9 februari om säkerhetsriskerna med AI, enligt Bloomberg. Alla fem har tackat ja. Demokraterna, som tar över majoriteten i kongressen, vill skärpa regleringen och kräver i en tiopunktsplan bland annat att alla AI-system ska kunna stängas av.
+    en: Elon Musk, Sam Altman, Mark Zuckerberg, Dario Amodei and Sundar Pichai will be questioned in the US House of Representatives on 9 February about AI's security risks, per Bloomberg. All five have accepted. The Democrats, who are taking over the majority in Congress, want tighter regulation, and a ten-point plan of theirs demands among other things that every AI system can be shut down.
+  tags:
+  - anthropic
+  - openai
+  - google
+  people:
+  - Elon Musk
+  - Sam Altman
+  - Mark Zuckerberg
+  - Dario Amodei
+  - Sundar Pichai
+  - Frank Pallone
+  authors: []
+
+- id: kvartal-2026-strommer-sjalvkritisk
+  title: Strömmer självkritisk om AI-beredskapen
+  publication: kvartal
+  date: 2026-12-29
+  type: news
+  access: open
+  url: https://kvartal.se/nyheter/artiklar/strommer-sjalvkritisk-om-ai-beredskapen/cG9zdDozMDMwNTc
+  summary:
+    sv: Justitieminister Gunnar Strömmer (M) anser att dagens säkerhetssystem inte är tillfredsställande när det gäller riskerna med AI, och att svenska myndigheter är förberedda i varierande grad. Det säger han i Malou under ytan. Politiken har varit långsam med att förstå problemen, och själv är han inte tillräckligt insatt i frågan. Han varnar samtidigt för att europeiska regleringar kan hämma teknikens möjligheter.
+    en: Justice minister Gunnar Strömmer (M) considers today's security systems unsatisfactory when it comes to the risks of AI, and Swedish agencies prepared to varying degrees. He says so in the programme Malou under ytan. Politics has been slow to understand the problems, and he himself is not well enough versed in the issue. He also warns that European regulation can hamper the technology's possibilities.
+  people:
+  - Gunnar Strömmer
+  authors: []
+
+- id: ottsjo-2026-ny-teknik-2027
+  title: Vi har bara sett början – 2027 blir året då AI förändrar allt
+  authors:
+  - Peter Ottsjö
+  publication: ny-teknik
+  date: 2026-12-30
+  type: column
+  access: open
+  section: Krönika
+  url: https://www.nyteknik.se/kroenikor/vi-har-bara-sett-boerjan-2027-blir-aret-da-ai-foeraendrar-allt/4526543
+  summary:
+    sv: 'Tretton förutsägelser om AI under 2027. Författarens poänger: AI-forskningen blir helt automatiserad, och ingen vet om kontrollen kan behållas. Ett cyberangrepp får USA att ta sig rätten att säkerhetspröva och stoppa modeller. Sysselsättningen blir en akut politisk fråga. Motståndet mot AI blir en folkrörelse och stoppar tillfälligt nya datacenter i något europeiskt land, men leder på det stora hela ingen vart.'
+    en: 'Thirteen predictions for AI in 2027. The writer''s points: AI research becomes fully automated, and nobody knows whether control can be kept. A cyber attack makes the US claim the right to safety-test and stop models. Employment becomes an acute political issue. Resistance to AI becomes a popular movement and temporarily stops new data centres in some European country, but on the whole leads nowhere.'
+  tags:
+  - anthropic
+  people:
+  - Jensen Huang
+  - Arthur Mensch
+  - Jared Kaplan
