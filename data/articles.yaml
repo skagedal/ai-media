@@ -7172,8 +7172,6 @@
   summary:
     sv: Minnesmästaren Jonas von Essen har på några månader blivit landets mest profilerade ”AI-doomer”, sedan han i Framgångspodden sa att risken är över tio procent att vi alla är döda inom tio år. Scenariot AI 2027 utlöste en depression, och psykologen bad honom oroa sig för klimatet i stället. Pressad av reportern medger han att kapitalismen driver utvecklingen, men menar att risken ligger i AI:n.
     en: The memory champion Jonas von Essen has within a few months become Sweden's most prominent "AI doomer", after saying on Framgångspodden that the risk is over ten percent that we are all dead within ten years. The AI 2027 scenario triggered a depression, and his psychologist told him to worry about the climate instead. Pressed by the reporter, he grants that capitalism drives development but holds that the risk lies in the AI.
-  tags:
-  - pause-ai-se
   people:
   - Jonas von Essen
   - Alexander Pärleros
@@ -7211,6 +7209,7 @@
     sv: 'Pause AI:s demonstration på Medborgarplatsen och techledarnas varningar prövas mot misstanken att domedagsretoriken bara är pr. Författarens poänger: Att scenarierna gynnar techeliten gör dem inte falska. Hugging Face-incidenten och METR:s rapport om att AI:s andel av Anthropics interna forskning ökat från 1 till 26 procent ger skäl till oro. Regeringens AI-politik handlar bara om tillväxt. Vi behöver all skrämselpropaganda vi kan få.'
     en: 'Pause AI''s demonstration at Medborgarplatsen and tech leaders'' warnings are tested against the suspicion that doomsday rhetoric is mere PR. The writer''s points: That the scenarios benefit the tech elite does not make them false. The Hugging Face incident and METR''s report that AI''s share of Anthropic''s internal research rose from 1 to 26 per cent give reason for concern. The government''s AI policy is only about growth. We need all the scare propaganda we can get.'
   tags:
+  - pause-ai-se
   - anthropic
   - metr
   people:
@@ -7948,6 +7947,27 @@
   people:
   - Gunnar Strömmer
   authors: []
+
+- id: dn-2026-odesfragorna
+  title: Ödesfrågorna för AI under 2027
+  authors:
+  - Linus Larsson
+  - Simon Campanello
+  publication: dn
+  date: 2026-12-29
+  type: news
+  access: paywall
+  section: Ekonomi
+  url: https://www.dn.se/ekonomi/odesfragorna-for-ai-under-2027/
+  summary:
+    sv: En genomgång av frågorna som väntas prägla AI under 2027. AI-förstärkta dataintrång väntas bli värre och snart ske nästan utan människor. Flera europeiska ledare varnade vid G20 för en allvarlig incident eller AI-katastrof, och Storbritanniens Andy Burnham väntas driva på för reglering, som Donald Trump lär motsätta sig. Andra frågor är jobben, OpenAI:s börsnotering, dyrare AI-tjänster och Europas digitala suveränitet.
+    en: A run-through of the questions expected to mark AI in 2027. AI-boosted data breaches are expected to get worse and soon to happen almost without humans. Several European leaders warned at the G20 of a serious incident or an AI catastrophe, and Britain's Andy Burnham is expected to push for regulation, which Donald Trump is likely to oppose. Other questions are jobs, OpenAI's listing, dearer AI services and Europe's digital sovereignty.
+  tags:
+  - openai
+  people:
+  - Andy Burnham
+  - Donald Trump
+  - Geoffrey Hinton
 
 - id: ottsjo-2026-ny-teknik-2027
   title: Vi har bara sett början – 2027 blir året då AI förändrar allt
