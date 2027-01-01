@@ -192,3 +192,13 @@
   name: Svensk Tidskrift
   kind: magazine
   url: https://www.svensktidskrift.se/
+
+- id: hallandsposten
+  name: Hallandsposten
+  kind: newspaper
+  url: https://www.hallandsposten.se/
+
+- id: proletaren
+  name: Proletären
+  kind: newspaper
+  url: https://proletaren.se/

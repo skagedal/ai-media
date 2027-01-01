@@ -7215,6 +7215,24 @@
   people:
   - Ajeya Cotra
 
+- id: bengtsson-2026-hallandsposten
+  title: Inför en paus av de mest avancerade AI-modellerna
+  authors:
+  - Markus Bengtsson
+  publication: hallandsposten
+  date: 2026-12-14
+  type: op-ed
+  access: open
+  section: Debatt
+  url: https://www.hallandsposten.se/asikter/debatt/infor-ett-paus-av-de-mest-avancerade-ai-modellerna.44883242-b3e4-52ca-b942-5f9db967bdb1
+  summary:
+    sv: 'En internationell paus i utvecklingen av de mest avancerade AI-modellerna efterlyses. Författarens poänger: Pausen berör bara några få amerikanska och kinesiska bolag, och Sveriges AI-satsningar kan fortsätta. AI-system har redan kringgått säkerhetssystem, och MI6-chefen Blaise Metreweli varnar för självförbättrande AI. Sverige bör driva på för internationella avtal och ett oberoende organ som kontrollerar att de följs.'
+    en: 'An international pause in the development of the most advanced AI models is called for. The writer''s points: The pause concerns only a few American and Chinese companies, and Sweden''s AI investments can go on. AI systems have already got around security systems, and MI6 chief Blaise Metreweli warns of self-improving AI. Sweden should push for international agreements and an independent body that checks that they are kept.'
+  tags:
+  - pause-ai-se
+  people:
+  - Blaise Metreweli
+
 - id: osika-2026-di
   title: AI:s kraft kräver ambitiös nationell satsning
   authors:
@@ -7399,6 +7417,24 @@
     en: 'The G20 meeting at Donald Trump''s golf club in Florida is described as a parody. The writer''s points: The world''s two mightiest nuclear powers are led by men who lack control. Corruption showed everywhere, and the resolution left out the war on Ukraine, a win for the Kremlin. Trump noted that it mentions "superintelligence", his word for AI. Europe''s firm solidarity with Ukraine was the bright spot.'
   people:
   - Donald Trump
+
+- id: szandrowski-2026-proletaren
+  title: Tusen tog ton mot techjättarna
+  authors:
+  - Artur Szandrowski
+  publication: proletaren
+  date: 2026-12-16
+  type: news
+  access: open
+  url: https://proletaren.se/artikel/tusen-tog-ton-mot-techjattarna/
+  summary:
+    sv: Pause AI samlade omkring tusen deltagare i Stockholm den 5 december, i vad som beskrivs som Sveriges hittills största demonstration mot AI. Talespersonen Simon Holm vill att politikerna tar risken för mänsklig utrotning på allvar och att Sverige driver på för ett avtal om en paus, med ett internationellt organ likt IAEA. Nästa demonstration hålls den 6 februari.
+    en: Pause AI gathered about a thousand people in Stockholm on 5 December, in what is described as Sweden's largest demonstration against AI so far. Spokesperson Simon Holm wants politicians to take the risk of human extinction seriously and Sweden to push for an agreement on a pause, with an international body like the IAEA. The next demonstration is on 6 February.
+  tags:
+  - pause-ai-se
+  people:
+  - Simon Holm
+  - Thord Eriksson
 
 - id: lovin-2026-sydsvenskan
   title: 'Miljöpartiet: ”Kristersson, när tänker du skriva under AI-uppropet?”'
@@ -7988,3 +8024,50 @@
   - Jensen Huang
   - Arthur Mensch
   - Jared Kaplan
+
+- id: kvartal-2026-microsofts-ai-chef
+  title: 'Microsofts AI-chef: AI kan överträffa människan 2027'
+  publication: kvartal
+  date: 2026-12-30
+  type: news
+  access: paywall
+  url: https://kvartal.se/nyheter/artiklar/microsofts-ai-chef-ai-kan-overtraffa-manniskan-2027/cG9zdDozMDQwNDg
+  summary:
+    sv: Microsofts AI-chef Mustafa Suleyman förutspår att AI kan vara mer kapabel än någon människa redan i slutet av 2027, och kallar det mänsklighetens största utmaning. Han väntar sig en omfattande cyberattack, en allvarlig incident där kontrollen över AI-system förloras och en katastrof som får världsledarna att begränsa utvecklingen. USA och Kina måste samarbeta mer, och AI-system som försörjer sig själva bör förbjudas.
+    en: Microsoft's AI chief Mustafa Suleyman predicts that AI may be more capable than any human by the end of 2027, and calls it humanity's greatest challenge. He expects a large cyber attack, a serious incident where control of AI systems is lost, and a catastrophe that makes world leaders limit development. The US and China must cooperate more, and AI systems that support themselves should be banned.
+  people:
+  - Mustafa Suleyman
+  authors: []
+
+- id: tt-2026-ny-teknik
+  title: 'Källkoden till språkmodeller från Google stulna: ”Allvarlig incident”'
+  authors:
+  - TT
+  publication: ny-teknik
+  date: 2026-12-30
+  type: news
+  access: open
+  section: Tech
+  url: https://www.nyteknik.se/tech/kaellkoden-till-sprakmodeller-fran-google-stulna-allvarlig-incident/4526754
+  summary:
+    sv: Hackare kom under julhelgen över källkoden till Googles AI-modeller Gemini 4 Hydrogen och Carbon. Om modellernas vikter också stals är oklart; i så fall kan skyddsmekanismerna tas bort. Sella Nevo på RAND varnar för att stölden kan hjälpa Kina eller kriminella, och frågar om de mest avancerade modellerna ska behandlas som kommersiella produkter eller nationella säkerhetsintressen. FBI utreder.
+    en: Over Christmas hackers obtained the source code of Google's AI models Gemini 4 Hydrogen and Carbon. Whether the models' weights were stolen too is unclear; if so, the safeguards can be removed. Sella Nevo of RAND warns that the theft may help China or criminals, and asks whether the most advanced models should be treated as commercial products or national security interests. The FBI is investigating.
+  tags:
+  - google
+  - cyberthreats
+  people:
+  - Sella Nevo
+
+- id: werner-2027-svd
+  title: Tufft med nyårslöften? Lugnt, det blir värre
+  authors:
+  - Björn Werner
+  publication: svd
+  date: 2027-01-01
+  type: column
+  access: paywall
+  section: Kultur
+  url: https://www.svd.se/a/1v7OWe/tufft-med-nyarsloften-lugnt-det-blir-varre
+  summary:
+    sv: 'Oron för AI jämförs med nittiotalets hajp kring det fettfria fettet Olestra. Författarens poänger: Människor har svårt att hantera nyheter om revolutionerande uppfinningar, och rapporteringen handlar allt mer om oro och allt mindre om faktiska framsteg. Men om AI-forskarna har rätt är 2027 ett av de sista åren då mänsklig intelligens spelar någon roll, och då är det hög tid att göra något som betyder något.'
+    en: 'The worry about AI is compared with the nineties hype around the fat-free fat Olestra. The writer''s points: People find it hard to handle news of revolutionary inventions, and the reporting is more and more about worry and less about actual advances. But if the AI researchers are right, 2027 is one of the last years when human intelligence matters, and then it is high time to do something that counts.'
