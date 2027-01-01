@@ -11,6 +11,7 @@ except where the table says a tile was made instead.
 | arbetet | https://media.arto.se/app/uploads/sites/10/2025/03/21104329/cropped-arbetet.png?w=512&h=512&pad=52 |
 | arbetsvarlden | https://www.arbetsvarlden.se/wp-content/themes/tco-2026/images/favicons/AV-favicon.png |
 | axess | https://axess.b-cdn.net/wp-content/uploads/2025/09/cropped-32x32-1-1-sv.svg (rendered to PNG) |
+| biblioteksbladet | https://www.biblioteksbladet.se/app/themes/biblioteksbladet/dist/images/favicons/apple-touch-icon_a395cfe9.png |
 | borskollen | https://img.borskollen.se/public/favicon/android-chrome-512x512.png |
 | breakit | https://www.breakit.se/img/icons/favicons/android-chrome-512x512.png |
 | computer-sweden | https://computersweden.se/wp-content/uploads/2026/11/favicon-512x512-1.png |
@@ -33,15 +34,18 @@ except where the table says a tile was made instead.
 | forskning-se | https://forskning.se/app/uploads/2024/03/favicon-1.png |
 | fysikaktuellt | none usable found; a plain grey tile with initials, made for this site |
 | gp | https://www.gp.se/images/slm/gp/favicons/apple-touch-icon.png |
+| hallandsposten | https://www.hallandsposten.se/images/slm/hp/favicons/apple-touch-icon.png |
 | hbl | https://www.hbl.fi/apple-icon-v2.png |
 | humanisten | https://humanisterna.se/wp-content/uploads/2015/01/Ikon_Facebook_200x200.png (publisher Humanisterna's mark) |
 | kit | https://kit.se/apple-touch-icon.png |
 | kvartal | https://kvartal.se/icon-512.png |
 | kyrkans-tidning | https://www.kyrkanstidning.se/view-resources/dachser2/public/kyrkanstidning/web-app-manifest-512x512.png |
 | m3 | https://www.m3.se/wp-content/uploads/2026/11/favicon-512x512-1.png |
+| nwt | https://www.nwt.se/apple-icon-v2.png |
 | ny-teknik | https://www.nyteknik.se/view-resources/dachser2/public/nyteknik/android-chrome-512x512.png |
 | opulens | https://www.opulens.se/wp-content/uploads/2019/03/cropped-favicon512x512-270x270.png |
 | placera | https://www.placera.se/static/icons/icon-1024x1024.png |
+| proletaren | https://cdn.proletaren.se/wp-content/uploads/2025/04/cropped-primaert_logo_mark-rod-180x180.png |
 | realtid | https://www.realtid.se/favicons/android-chrome-512x512.png |
 | respons | https://tidskriftenrespons.se/wp-content/uploads/2023/09/cropped-favicon-512x512-1-180x180.png |
 | sans | https://fritanke.se/wp-content/themes/fritanke-2020/assets/images/fritanke_logo_256x256.png (publisher Fri Tanke's mark) |
