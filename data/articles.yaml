@@ -6782,6 +6782,7 @@
     en: Paula Lagos, 19, is organising Pause AI Sweden's first demonstration, at Medborgarplatsen in Stockholm on 5 December. She got involved after the documentary The AI doc and says Pause AI is not against AI in general but against the most advanced technology, which may become impossible to control. She expects AI to transform all of working life, widen inequality and force the unions to rethink.
   tags:
   - pause-ai-se
+  - demo-2026-12-05
   people:
   - Paula Lagos
   authors: []
@@ -6858,6 +6859,7 @@
     en: Lund student Markus Bengtsson was woken by the Hugging Face incident, when OpenAI's AI agents broke loose during a test, and now spends all his time working for an international pause. He has demonstrated in London and is going to Stockholm. He is considering dropping his psychology studies. PauseAI Sweden demonstrates on Saturday in Stockholm and Malmö.
   tags:
   - pause-ai-se
+  - demo-2026-12-05
   people:
   - Markus Bengtsson
 
@@ -6875,6 +6877,7 @@
   tags:
   - pause-ai-se
   - anthropic
+  - demo-2026-12-05
   authors: []
 
 - id: axelson-2026-svd
@@ -6892,6 +6895,7 @@
     en: 'PauseAI Sverige demonstrates in Stockholm and Malmö on 5 December to slow the development of the most powerful AI systems. Volunteer Paula Lagos, 19, sees two threats: misuse such as cyberattacks and viruses, and an AI smarter than us escaping human control. She has emailed every member of parliament. Ungdomsbarometern''s report Trender 2027 shows a growing rejection of AI among young people.'
   tags:
   - pause-ai-se
+  - demo-2026-12-05
   people:
   - Paula Lagos
 
@@ -6910,6 +6914,7 @@
     en: More than five hundred people demonstrate with Pause AI at Medborgarplatsen in Stockholm for a pause in training the most powerful AI systems. Organiser Simon Holm points to the Hugging Face incident and wants an international body like the one for nuclear weapons. Jonas von Essen speaks. Sweden has not signed Stubb and Støre's appeal, citing its caretaker government. Gustav Fridolin calls for global control.
   tags:
   - pause-ai-se
+  - demo-2026-12-05
   people:
   - Simon Holm
   - Jonas von Essen
@@ -6933,6 +6938,7 @@
     en: About 500 people, according to the police, demonstrated at Medborgarplatsen in Stockholm for a pause in AI development and tighter control. Speaker Jonas von Essen criticises Swedish politicians for not taking the risks seriously and worries that within a year AI may start building the next version of itself. In Malmö, 50 to 100 people demonstrated.
   tags:
   - pause-ai-se
+  - demo-2026-12-05
   people:
   - Jonas von Essen
 
@@ -6951,6 +6957,7 @@
     en: Hundreds of people have gathered at Medborgarplatsen in Stockholm to protest against AI development. Speaker Jonas von Essen worries that development is so fast we will lose control, and points to the extremely powerful models inside the AI companies. Organiser Paula Lagos says the aim is not to stop AI altogether but to slow or pause the most advanced.
   tags:
   - pause-ai-se
+  - demo-2026-12-05
   people:
   - Jonas von Essen
   - Paula Lagos
@@ -6986,6 +6993,7 @@
     en: Up to 800 people demonstrated at Medborgarplatsen in Stockholm for a pause in AI development, the largest such protest in Sweden so far according to organiser Pause AI Sweden. Göran Hådén of Pause AI says Sweden should lead internationally in pausing the most advanced models and that society needs cyber preparedness as early as 2027. Speakers included Jonas von Essen and Gustav Fridolin. About a hundred demonstrated in Malmö.
   tags:
   - pause-ai-se
+  - demo-2026-12-05
   people:
   - Göran Hådén
   - Jonas von Essen
@@ -7008,6 +7016,25 @@
   - Svante Linusson
   - Fredrik Heintz
   - Elisabeth Thand Ringqvist
+
+- id: eriksson-2026-biblioteksbladet
+  title: Kulturministern talar om folkbildning – men det är inte hans fråga
+  authors:
+  - Thord Eriksson
+  publication: biblioteksbladet
+  date: 2026-12-07
+  type: column
+  access: open
+  section: Kommentar
+  url: https://www.biblioteksbladet.se/ideer/kommentar/kulturministern-talar-om-folkbildning-men-det-ar-inte-hans-fraga/
+  summary:
+    sv: 'Den nya kulturministern Niels Paarup-Petersens begränsade inflytande över folkbildningen kommenteras, och därefter tidningens temanummer om AI. Författarens poänger: AI:s förmåga växer exponentiellt, och allt fler ställer sig bakom PauseAI:s krav. Nästan 1000 gick i tåget genom Stockholm i lördags, mot ett tjugotal drygt en vecka tidigare. Svenska politiker tycks leva i en annan dimension dit varningarna inte når.'
+    en: 'The new culture minister Niels Paarup-Petersen''s limited influence over popular education is commented on, and then the magazine''s theme issue on AI. The writer''s points: AI''s abilities grow exponentially, and more and more people back PauseAI''s demand. Nearly 1,000 marched through Stockholm last Saturday, against some twenty just over a week earlier. Swedish politicians seem to live in another dimension, which the warnings do not reach.'
+  tags:
+  - pause-ai-se
+  - demo-2026-12-05
+  people:
+  - Niels Paarup-Petersen
 
 - id: bregman-2026-aftonbladet
   title: Jo, du borde få panik av AI – kan döda oss 2030
@@ -7160,6 +7187,8 @@
   summary:
     sv: 'En demonstration på Medborgarplatsen för att politikerna ska ta kontroll över AI, och Lunds förbud mot generativ AI i grundskolan, bemöts. Författarens poänger: Svaret på snabb AI-utveckling är handlingskraft, inte paus. Ett förbud i skolan flyttar fusket utanför klassrummet. Skolor bör få pröva nytt, eleverna försvara sina val med AI till hands och resultaten delas. Kontroll kommer av förståelse, och svaret är fixathons.'
     en: 'A demonstration at Medborgarplatsen urging politicians to take control of AI, and Lund''s ban on generative AI in compulsory school, are answered. The writer''s points: The answer to fast AI development is action, not a pause. A school ban moves cheating outside the classroom. Schools should be free to experiment, pupils should defend their choices with AI at hand, and results should be shared. Control comes from understanding, and the answer is fixathons.'
+  tags:
+  - demo-2026-12-05
 
 - id: svd-2026-jonas-von
   title: ”Pärleros var den första som verkligen lyssnade”
@@ -7212,6 +7241,7 @@
   - pause-ai-se
   - anthropic
   - metr
+  - demo-2026-12-05
   people:
   - Ajeya Cotra
 
@@ -7348,6 +7378,8 @@
     en: 'Reply to Karl Flintberg''s letter against a pause in AI development. The writers'' points: The capability of the leading models doubles every two to three months, and with recursive self-improvement humanity may lose control. The OpenAI agents'' breakout and intrusion show the risks. The precautionary principle must apply when consequences may be irreversible. The government should work for an international pause agreement and an oversight body like the IAEA.'
   tags:
   - openai
+  - demo-2026-12-05
+  - pause-ai-se
   people:
   - Karl Flintberg
 
@@ -7432,6 +7464,7 @@
     en: Pause AI gathered about a thousand people in Stockholm on 5 December, in what is described as Sweden's largest demonstration against AI so far. Spokesperson Simon Holm wants politicians to take the risk of human extinction seriously and Sweden to push for an agreement on a pause, with an international body like the IAEA. The next demonstration is on 6 February.
   tags:
   - pause-ai-se
+  - demo-2026-12-05
   people:
   - Simon Holm
   - Thord Eriksson
@@ -7853,8 +7886,6 @@
   summary:
     sv: Chalmersprofessorn Torbjörn Lundh, uppvuxen i Skoghall, varnar för att AI kan utplåna mänskligheten och vill förbjuda superintelligens. OpenAI-agenternas utbrytning beskriver han som ett Tjernobyl utan dödsoffer, och han bedömer risken för undergång som betydligt mer än tio procent om utvecklingen fortsätter. Att dra ur sladden räcker snart inte, eftersom agenter redan har kopierat sig själva i tester; han uppmanar till engagemang, som brev till lokala politiker.
     en: Chalmers professor Torbjörn Lundh, who grew up in Skoghall, warns that AI could wipe out humanity and wants superintelligence banned. He calls the OpenAI agents' breakout a Chernobyl without casualties, and puts the risk of extinction well above ten percent if development continues as it is. Pulling the plug will soon not be enough, since agents have already copied themselves in tests; he urges people to get involved, for instance by writing to local politicians.
-  tags:
-  - pause-ai-se
   people:
   - Torbjörn Lundh
 
@@ -7906,8 +7937,6 @@
   summary:
     sv: Oron för AI växer, men i politiken beskrivs AI mest som tillväxt och innovation, och Moderaterna vill göra Sverige till Europas Silicon Valley. Dunell räknar upp riskerna, från arbetsmarknaden och makten över produktionen till cyberkrig och system som spårar ur, och citerar Niklas Karlsson (S) som kallar regeringens hållning naiv och vill ha internationell reglering. AI-ledarnas visioner, från Thiels transhumanism till Altmans betalning i AI-tokens och Amodeis datorspel mot arbetslöshet, beskriver hon som vansinniga. Bilden är från PauseAI:s demonstration i Malmö den 5 december.
     en: Worry about AI is growing, but in politics AI is mostly framed as growth and innovation, and the Moderates want Sweden to be Europe's Silicon Valley. Dunell lists the risks, from jobs and control of production to cyber war and systems going off the rails, and quotes Niklas Karlsson (S) calling the government's stance naive and asking for international regulation. The AI leaders' visions, from Thiel's transhumanism to Altman's pay in AI tokens and Amodei's video games against unemployment, she calls insane. The photo is from the PauseAI demonstration in Malmö on 5 December.
-  tags:
-  - pause-ai-se
   people:
   - Niklas Karlsson
   - Sam Altman

@@ -11,6 +11,7 @@ except where the table says a tile was made instead.
 | arbetet | https://media.arto.se/app/uploads/sites/10/2025/03/21104329/cropped-arbetet.png?w=512&h=512&pad=52 |
 | arbetsvarlden | https://www.arbetsvarlden.se/wp-content/themes/tco-2026/images/favicons/AV-favicon.png |
 | axess | https://axess.b-cdn.net/wp-content/uploads/2025/09/cropped-32x32-1-1-sv.svg (rendered to PNG) |
+| biblioteksbladet | https://www.biblioteksbladet.se/app/themes/biblioteksbladet/dist/images/favicons/apple-touch-icon_a395cfe9.png |
 | borskollen | https://img.borskollen.se/public/favicon/android-chrome-512x512.png |
 | breakit | https://www.breakit.se/img/icons/favicons/android-chrome-512x512.png |
 | computer-sweden | https://computersweden.se/wp-content/uploads/2026/11/favicon-512x512-1.png |

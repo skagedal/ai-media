@@ -202,3 +202,8 @@
   name: Proletären
   kind: newspaper
   url: https://proletaren.se/
+
+- id: biblioteksbladet
+  name: Biblioteksbladet
+  kind: magazine
+  url: https://www.biblioteksbladet.se/
